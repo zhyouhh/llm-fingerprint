@@ -18,7 +18,7 @@ const args = parseArgs();
 
 const USAGE = `node scripts/model-matrix.js [--fp-protocol P] [--json <file>]
 
-  --fp-protocol P  chat | responses（默认 responses）
+  --fp-protocol P  chat | responses | responses-low（默认 responses）
   --json <file>    同时写出 JSON，供 UI 用
 
 0 请求。对角线是各模型**自己的噪声地板**——某格 ≤ 该行对角线 = 两个模型分不出来。`;

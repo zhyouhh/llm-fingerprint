@@ -18,6 +18,8 @@ test('a protocol mismatch is refused, loudly', () => {
   // References written before the field existed were all collected over chat.
   assert.equal(assertSameProtocol(undefined, 'chat'), 'chat');
   assert.throws(() => assertSameProtocol(undefined, 'responses'), /protocol mismatch/);
+  assert.throws(() => assertSameProtocol('responses', 'responses-low'), /protocol mismatch/);
+  assert.throws(() => assertSameProtocol('responses-low', 'responses'), /protocol mismatch/);
 });
 
 test('the Responses fingerprint body is frozen, like I-1 freezes the chat one', async () => {
@@ -52,9 +54,21 @@ test('the chat probe still sends the paper body', async () => {
   } finally { await stub.close(); }
 });
 
-test('both protocols are declared with what they actually send', () => {
-  assert.deepEqual(Object.keys(FINGERPRINT_PROTOCOLS), ['chat', 'responses']);
+test('protocols are declared with what they actually send', () => {
+  assert.deepEqual(Object.keys(FINGERPRINT_PROTOCOLS), ['chat', 'responses', 'responses-low']);
   assert.deepEqual(FINGERPRINT_PROTOCOLS.chat.params.reasoning, { enabled: false });
   assert.deepEqual(FINGERPRINT_PROTOCOLS.responses.params.reasoning, { effort: 'none' });
   assert.throws(() => fingerprintProbeFactory('grpc'), /unknown fingerprint protocol/);
+});
+
+test('the low profile changes only effort and cannot silently use the none probe', async () => {
+  const stub = await startStub([{ json: responsesOk('47') }]);
+  try {
+    await fingerprintProbeFactory('responses-low')({ baseUrl: stub.baseUrl, apiKey: 'k', retry: FAST })
+      ({ model: 'gpt-6-astra', system: 'SYS', user: 'USR' });
+    assert.deepEqual(stub.received[0].json, {
+      model: 'gpt-6-astra', input: 'USR', max_output_tokens: 16, store: false,
+      instructions: 'SYS', reasoning: { effort: 'low' },
+    });
+  } finally { await stub.close(); }
 });

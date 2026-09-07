@@ -36,10 +36,19 @@ export const FINGERPRINT_PROTOCOLS = Object.freeze({
     params: { max_output_tokens: 16, reasoning: { effort: 'none' }, store: false },
     note: 'official-API-compatible; reasoning is disabled through effort:none instead',
   },
+  'responses-low': {
+    id: 'responses-low',
+    params: { max_output_tokens: 16, reasoning: { effort: 'low' }, store: false },
+    note: 'low-effort reference; compare only with responses-low, never with effort:none',
+  },
 });
 
 /** Wrap a Responses client in the fingerprint probe interface ({model, system, user}). */
 export function createResponsesFingerprintProbe(cfg) {
+  return responsesProbe(cfg, FINGERPRINT_PROTOCOLS.responses.params);
+}
+
+function responsesProbe(cfg, params) {
   const client = createResponsesClient(cfg);
   return async function probe({ model, system, user }) {
     // Frozen exactly like I-1 freezes the chat body: same fields, same values, every
@@ -48,19 +57,20 @@ export function createResponsesFingerprintProbe(cfg) {
       model,
       instructions: system,
       input: user,
-      maxOutputTokens: FINGERPRINT_PROTOCOLS.responses.params.max_output_tokens,
-      reasoning: FINGERPRINT_PROTOCOLS.responses.params.reasoning,
+      maxOutputTokens: params.max_output_tokens,
+      reasoning: params.reasoning,
     });
   };
 }
 
 /**
- * @param {'chat'|'responses'} protocol
+ * @param {'chat'|'responses'|'responses-low'} protocol
  * @returns {(cfg: object) => Function}
  */
 export function fingerprintProbeFactory(protocol) {
   if (protocol === 'chat') return createChatProbe;
   if (protocol === 'responses') return createResponsesFingerprintProbe;
+  if (protocol === 'responses-low') return (cfg) => responsesProbe(cfg, FINGERPRINT_PROTOCOLS['responses-low'].params);
   throw new Error(`unknown fingerprint protocol: ${protocol}`);
 }
 

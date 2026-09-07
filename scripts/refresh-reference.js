@@ -35,9 +35,9 @@ const USAGE = `node scripts/refresh-reference.js --endpoint <id> --model M [--ce
   --cells full     重采论文 paper-1 全部 40 格（1200 次）—— L2 精度靠这个
                    L2 对「格子」做 bootstrap，6 个格子的区间再怎么加采样也窄不下来
   --reps N         每格次数（默认 30，与既有参照同口径）
-  --fp-protocol P  指纹层协议: chat（默认，论文口径）| responses（官方 API 唯一可行的）
+  --fp-protocol P  chat（默认）| responses（none）| responses-low（low，独立参照）
 
-⚠️ 两种协议的分布不同，参照与待测必须用同一种。文件会记下它，比较时会校验。`;
+⚠️ 不同协议或推理档位的分布不可混比，参照与待测必须用同一种。文件会记下它，比较时会校验。`;
 
 const { endpoint, apiKey } = resolveEndpointArg(args, { usage: USAGE });
 // The usage text has always said a reference may only come from a genuine endpoint;
@@ -59,7 +59,7 @@ if (!['l1', 'all', 'full'].includes(which)) {
 }
 const fpProtocol = args['fp-protocol'] === true ? 'chat' : (args['fp-protocol'] ?? 'chat');
 if (!FINGERPRINT_PROTOCOLS[fpProtocol]) {
-  console.error(`--fp-protocol takes chat or responses, got ${fpProtocol}`);
+  console.error(`--fp-protocol takes ${Object.keys(FINGERPRINT_PROTOCOLS).join(' | ')}, got ${fpProtocol}`);
   process.exit(2);
 }
 
