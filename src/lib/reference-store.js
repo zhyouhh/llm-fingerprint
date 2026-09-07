@@ -14,6 +14,7 @@
 // cells from. loadReference still checks the stamp, for files moved by hand.
 
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { usageError } from './errors.js';
@@ -129,6 +130,29 @@ export function loadReferenceChecks(protocol, { root = DEFAULT_REFERENCE_ROOT } 
     .sort()
     .map((file) => JSON.parse(readFileSync(path.join(dir, file), 'utf8')))
     .filter((check) => check.fingerprint_protocol === protocol);
+}
+
+/** A held-out check belongs to the exact references it tested. Refreshed or expanded
+ * libraries must not inherit a previous validation claim. Raw samples never ship here. */
+export function loadReferenceValidation(protocol, { root = DEFAULT_REFERENCE_ROOT } = {}) {
+  assertKnown(protocol);
+  const file = path.join(root, protocol, 'validation.json');
+  if (!existsSync(file)) return null;
+  const check = JSON.parse(readFileSync(file, 'utf8'));
+  if (check.dry_run || check.fingerprint_protocol !== protocol ||
+      JSON.stringify(check.fingerprint_params) !== JSON.stringify(FINGERPRINT_PROTOCOLS[protocol].params)) {
+    usageError(`validation parameters or provenance disagree with ${protocol}`);
+  }
+  const refs = loadAllReferences(protocol, { root });
+  const models = refs.map((r) => r.model);
+  if (JSON.stringify(Object.keys(check.reference_sha256 ?? {}).sort()) !== JSON.stringify(models)) {
+    usageError(`validation candidate library differs from ${protocol}; revalidate it`);
+  }
+  for (const model of models) {
+    const digest = createHash('sha256').update(readFileSync(referencePath(model, protocol, { root }))).digest('hex');
+    if (check.reference_sha256[model] !== digest) usageError(`validation is stale for ${model}; revalidate it`);
+  }
+  return check;
 }
 
 /** Protocols that have a reference for EVERY model in `models`. */

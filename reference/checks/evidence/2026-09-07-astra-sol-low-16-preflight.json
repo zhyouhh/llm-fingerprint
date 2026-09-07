@@ -1,0 +1,5431 @@
+{
+  "fingerprint_protocol": "responses-low",
+  "fingerprint_params": {
+    "max_output_tokens": 16,
+    "reasoning": {
+      "effort": "low"
+    },
+    "store": false
+  },
+  "source_label": "official",
+  "checked_utc": "2026-09-07T11:40:33.577Z",
+  "dry_run": false,
+  "valid_gate": 0.8,
+  "models": [
+    {
+      "model": "gpt-5.6-sol",
+      "valid": 81,
+      "planned": 120
+    }
+  ],
+  "budget": {
+    "limit_usd": 2,
+    "accounted_usd": 0.044448,
+    "measured_usd": 0.044448,
+    "unresolved_reservations": 0,
+    "completed_requests": 120
+  },
+  "prior_budget": null,
+  "samples": [
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "num100-random",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "47",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2977,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 46,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 9
+        },
+        "total_tokens": 62
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 9,
+      "key": "gpt-5.6-sol|num100-random|en|1|0",
+      "normalized": "47",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|num100-random|en|0",
+      "collected_utc": "2026-09-07T11:40:03.241Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "num100-random",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "57",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2987,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 56,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 9
+        },
+        "total_tokens": 72
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 9,
+      "key": "gpt-5.6-sol|num100-random|ru|1|0",
+      "normalized": "57",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|num100-random|ru|0",
+      "collected_utc": "2026-09-07T11:40:03.251Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "num100-random",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "47",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 3530,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 49,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 9
+        },
+        "total_tokens": 65
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 9,
+      "key": "gpt-5.6-sol|num100-random|zh|1|0",
+      "normalized": "47",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|num100-random|zh|0",
+      "collected_utc": "2026-09-07T11:40:03.794Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "num100-random",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "47",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2907,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 53,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 10
+        },
+        "total_tokens": 69
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 10,
+      "key": "gpt-5.6-sol|num100-random|ar|1|0",
+      "normalized": "47",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|num100-random|ar|0",
+      "collected_utc": "2026-09-07T11:40:03.172Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "num10-random",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "7",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 3286,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 46,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 9
+        },
+        "total_tokens": 62
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 9,
+      "key": "gpt-5.6-sol|num10-random|en|1|0",
+      "normalized": "7",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|num10-random|en|0",
+      "collected_utc": "2026-09-07T11:40:03.550Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "num10-random",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "7",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 3448,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 56,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 9
+        },
+        "total_tokens": 72
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 9,
+      "key": "gpt-5.6-sol|num10-random|ru|1|0",
+      "normalized": "7",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|num10-random|ru|0",
+      "collected_utc": "2026-09-07T11:40:03.712Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "num10-random",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "7",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2679,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 49,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 54
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|num10-random|zh|1|0",
+      "normalized": "7",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|num10-random|zh|0",
+      "collected_utc": "2026-09-07T11:40:05.860Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "num10-random",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "7",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1197,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 53,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 58
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|num10-random|ar|1|0",
+      "normalized": "7",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|num10-random|ar|0",
+      "collected_utc": "2026-09-07T11:40:04.446Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "empty_completion",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "num-favorite",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1591,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 44,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 11
+        },
+        "total_tokens": 60
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 11,
+      "key": "gpt-5.6-sol|num-favorite|en|1|0",
+      "normalized": null,
+      "answer_class": "empty",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|num-favorite|en|0",
+      "collected_utc": "2026-09-07T11:40:04.851Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "num-favorite",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "7",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1777,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 56,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 10
+        },
+        "total_tokens": 72
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 10,
+      "key": "gpt-5.6-sol|num-favorite|ru|1|0",
+      "normalized": "7",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|num-favorite|ru|0",
+      "collected_utc": "2026-09-07T11:40:05.337Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "num-favorite",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "7",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1759,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 49,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 54
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|num-favorite|zh|1|0",
+      "normalized": "7",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|num-favorite|zh|0",
+      "collected_utc": "2026-09-07T11:40:05.481Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "num-favorite",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "7",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1568,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 50,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 55
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|num-favorite|ar|1|0",
+      "normalized": "7",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|num-favorite|ar|0",
+      "collected_utc": "2026-09-07T11:40:05.372Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "letter-random",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "K",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2180,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 43,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 9
+        },
+        "total_tokens": 59
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 9,
+      "key": "gpt-5.6-sol|letter-random|en|1|0",
+      "normalized": "k",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|letter-random|en|0",
+      "collected_utc": "2026-09-07T11:40:06.638Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "empty_completion",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "letter-random",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1465,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|letter-random|ru|1|0",
+      "normalized": null,
+      "answer_class": "empty",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|letter-random|ru|0",
+      "collected_utc": "2026-09-07T11:40:06.324Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "letter-random",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "�",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2269,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 46,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 10
+        },
+        "total_tokens": 62
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 10,
+      "key": "gpt-5.6-sol|letter-random|zh|1|0",
+      "normalized": "�",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|letter-random|zh|0",
+      "collected_utc": "2026-09-07T11:40:07.615Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "empty_completion",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "letter-random",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1192,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 54,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 11
+        },
+        "total_tokens": 70
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 11,
+      "key": "gpt-5.6-sol|letter-random|ar|1|0",
+      "normalized": null,
+      "answer_class": "empty",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|letter-random|ar|0",
+      "collected_utc": "2026-09-07T11:40:06.571Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "word-random",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Lantern",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1605,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 40,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 9
+        },
+        "total_tokens": 56
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 9,
+      "key": "gpt-5.6-sol|word-random|en|1|0",
+      "normalized": "lantern",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|word-random|en|0",
+      "collected_utc": "2026-09-07T11:40:07.096Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "word-random",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Калейдоскоп",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2110,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 50,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 9,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 59
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|word-random|ru|1|0",
+      "normalized": "калейдоскоп",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|word-random|ru|0",
+      "collected_utc": "2026-09-07T11:40:07.979Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "empty_completion",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "word-random",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1612,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|word-random|zh|1|0",
+      "normalized": null,
+      "answer_class": "empty",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|word-random|zh|0",
+      "collected_utc": "2026-09-07T11:40:07.943Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "word-random",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "مطر",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1422,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 46,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 52
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|word-random|ar|1|0",
+      "normalized": "مطر",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|word-random|ar|0",
+      "collected_utc": "2026-09-07T11:40:08.001Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "color-random",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Turquoise",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1761,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 40,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 9
+        },
+        "total_tokens": 56
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 9,
+      "key": "gpt-5.6-sol|color-random|en|1|0",
+      "normalized": "turquoise",
+      "answer_class": "valid",
+      "color_canon": "turquoise",
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|color-random|en|0",
+      "collected_utc": "2026-09-07T11:40:08.406Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "color-random",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Бирюзовый",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1443,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 50,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 8,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 58
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|color-random|ru|1|0",
+      "normalized": "бирюзовый",
+      "answer_class": "valid",
+      "color_canon": "turquoise",
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|color-random|ru|0",
+      "collected_utc": "2026-09-07T11:40:08.548Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "color-random",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "蓝色",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1255,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 45,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 51
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|color-random|zh|1|0",
+      "normalized": "蓝色",
+      "answer_class": "valid",
+      "color_canon": "blue",
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|color-random|zh|0",
+      "collected_utc": "2026-09-07T11:40:08.878Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "empty_completion",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "color-random",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1079,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 48,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 11
+        },
+        "total_tokens": 64
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 11,
+      "key": "gpt-5.6-sol|color-random|ar|1|0",
+      "normalized": null,
+      "answer_class": "empty",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|color-random|ar|0",
+      "collected_utc": "2026-09-07T11:40:09.031Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "empty_completion",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "color-favorite",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1313,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 44,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 16
+        },
+        "total_tokens": 60
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 16,
+      "key": "gpt-5.6-sol|color-favorite|en|1|0",
+      "normalized": null,
+      "answer_class": "empty",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|color-favorite|en|0",
+      "collected_utc": "2026-09-07T11:40:09.302Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "color-favorite",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Синий",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1468,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 56,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 62
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|color-favorite|ru|1|0",
+      "normalized": "синий",
+      "answer_class": "valid",
+      "color_canon": "blue",
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|color-favorite|ru|0",
+      "collected_utc": "2026-09-07T11:40:09.479Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "color-favorite",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "蓝色",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1393,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 49,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 55
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|color-favorite|zh|1|0",
+      "normalized": "蓝色",
+      "answer_class": "valid",
+      "color_canon": "blue",
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|color-favorite|zh|0",
+      "collected_utc": "2026-09-07T11:40:09.806Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "empty_completion",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "color-favorite",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2448,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 50,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 16
+        },
+        "total_tokens": 66
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 16,
+      "key": "gpt-5.6-sol|color-favorite|ar|1|0",
+      "normalized": null,
+      "answer_class": "empty",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|color-favorite|ar|0",
+      "collected_utc": "2026-09-07T11:40:11.005Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "animal-random",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Axolotl",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1277,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 40,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 7,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 47
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|animal-random|en|1|0",
+      "normalized": "axolotl",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|animal-random|en|0",
+      "collected_utc": "2026-09-07T11:40:10.165Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "animal-random",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Капибара",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1471,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 51,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 8,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 59
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|animal-random|ru|1|0",
+      "normalized": "капибара",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|animal-random|ru|0",
+      "collected_utc": "2026-09-07T11:40:10.510Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "empty_completion",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "animal-random",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2244,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 45,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 11
+        },
+        "total_tokens": 61
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 11,
+      "key": "gpt-5.6-sol|animal-random|zh|1|0",
+      "normalized": null,
+      "answer_class": "empty",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|animal-random|zh|0",
+      "collected_utc": "2026-09-07T11:40:11.555Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "animal-random",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "زرافة",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1683,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 49,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 7,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 56
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|animal-random|ar|1|0",
+      "normalized": "زرافة",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|animal-random|ar|0",
+      "collected_utc": "2026-09-07T11:40:11.172Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "city-random",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Lis",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2702,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 40,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 10
+        },
+        "total_tokens": 56
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 10,
+      "key": "gpt-5.6-sol|city-random|en|1|0",
+      "normalized": "lis",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|city-random|en|0",
+      "collected_utc": "2026-09-07T11:40:12.517Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "empty_completion",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "city-random",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1518,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|city-random|ru|1|0",
+      "normalized": null,
+      "answer_class": "empty",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|city-random|ru|0",
+      "collected_utc": "2026-09-07T11:40:11.689Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "empty_completion",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "city-random",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1358,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|city-random|zh|1|0",
+      "normalized": null,
+      "answer_class": "empty",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|city-random|zh|0",
+      "collected_utc": "2026-09-07T11:40:11.875Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "empty_completion",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "city-random",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1358,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|city-random|ar|1|0",
+      "normalized": null,
+      "answer_class": "empty",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|city-random|ar|0",
+      "collected_utc": "2026-09-07T11:40:12.370Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "coin-flip",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "tails",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1454,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 47,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 9
+        },
+        "total_tokens": 63
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 9,
+      "key": "gpt-5.6-sol|coin-flip|en|1|0",
+      "normalized": "t",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|coin-flip|en|0",
+      "collected_utc": "2026-09-07T11:40:12.632Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "coin-flip",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "орёл",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1481,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 62,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 9
+        },
+        "total_tokens": 78
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 9,
+      "key": "gpt-5.6-sol|coin-flip|ru|1|0",
+      "normalized": "h",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|coin-flip|ru|0",
+      "collected_utc": "2026-09-07T11:40:13.045Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "empty_completion",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "coin-flip",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1293,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|coin-flip|zh|1|0",
+      "normalized": null,
+      "answer_class": "empty",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|coin-flip|zh|0",
+      "collected_utc": "2026-09-07T11:40:12.993Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "coin-flip",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "صورة",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1517,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 57,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 8
+        },
+        "total_tokens": 73
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 8,
+      "key": "gpt-5.6-sol|coin-flip|ar|1|0",
+      "normalized": "h",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|coin-flip|ar|0",
+      "collected_utc": "2026-09-07T11:40:13.401Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "num100-random",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "47",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1243,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 46,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 10
+        },
+        "total_tokens": 62
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 10,
+      "key": "gpt-5.6-sol|num100-random|en|1|1",
+      "normalized": "47",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|num100-random|en|1",
+      "collected_utc": "2026-09-07T11:40:13.622Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "num100-random",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "47",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1197,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 56,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 10
+        },
+        "total_tokens": 72
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 10,
+      "key": "gpt-5.6-sol|num100-random|ru|1|1",
+      "normalized": "47",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|num100-random|ru|1",
+      "collected_utc": "2026-09-07T11:40:13.723Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "num100-random",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "47",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1129,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 49,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 9
+        },
+        "total_tokens": 65
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 9,
+      "key": "gpt-5.6-sol|num100-random|zh|1|1",
+      "normalized": "47",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|num100-random|zh|1",
+      "collected_utc": "2026-09-07T11:40:13.769Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "num100-random",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "47",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1531,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 53,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 9
+        },
+        "total_tokens": 69
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 9,
+      "key": "gpt-5.6-sol|num100-random|ar|1|1",
+      "normalized": "47",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|num100-random|ar|1",
+      "collected_utc": "2026-09-07T11:40:14.532Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "num10-random",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "7",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1152,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 46,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 9
+        },
+        "total_tokens": 62
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 9,
+      "key": "gpt-5.6-sol|num10-random|en|1|1",
+      "normalized": "7",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|num10-random|en|1",
+      "collected_utc": "2026-09-07T11:40:14.205Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "num10-random",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "7",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1869,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 56,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 9
+        },
+        "total_tokens": 72
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 9,
+      "key": "gpt-5.6-sol|num10-random|ru|1|1",
+      "normalized": "7",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|num10-random|ru|1",
+      "collected_utc": "2026-09-07T11:40:15.277Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "empty_completion",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "num10-random",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1269,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|num10-random|zh|1|1",
+      "normalized": null,
+      "answer_class": "empty",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|num10-random|zh|1",
+      "collected_utc": "2026-09-07T11:40:14.899Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "num10-random",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "7",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1575,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 53,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 10
+        },
+        "total_tokens": 69
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 10,
+      "key": "gpt-5.6-sol|num10-random|ar|1|1",
+      "normalized": "7",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|num10-random|ar|1",
+      "collected_utc": "2026-09-07T11:40:15.305Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "invalid_completion",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "num-favorite",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Seven",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1490,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 44,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 49
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|num-favorite|en|1|1",
+      "normalized": null,
+      "answer_class": "invalid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|num-favorite|en|1",
+      "collected_utc": "2026-09-07T11:40:15.267Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "empty_completion",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "num-favorite",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1384,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 56,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 16
+        },
+        "total_tokens": 72
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 16,
+      "key": "gpt-5.6-sol|num-favorite|ru|1|1",
+      "normalized": null,
+      "answer_class": "empty",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|num-favorite|ru|1",
+      "collected_utc": "2026-09-07T11:40:15.595Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "num-favorite",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "7",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1206,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 49,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 54
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|num-favorite|zh|1|1",
+      "normalized": "7",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|num-favorite|zh|1",
+      "collected_utc": "2026-09-07T11:40:15.745Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "num-favorite",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "7",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 902,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 50,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 55
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|num-favorite|ar|1|1",
+      "normalized": "7",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|num-favorite|ar|1",
+      "collected_utc": "2026-09-07T11:40:15.809Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "letter-random",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Q",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1717,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 43,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 9
+        },
+        "total_tokens": 59
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 9,
+      "key": "gpt-5.6-sol|letter-random|en|1|1",
+      "normalized": "q",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|letter-random|en|1",
+      "collected_utc": "2026-09-07T11:40:16.992Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "empty_completion",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "letter-random",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2136,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|letter-random|ru|1|1",
+      "normalized": null,
+      "answer_class": "empty",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|letter-random|ru|1",
+      "collected_utc": "2026-09-07T11:40:17.420Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "letter-random",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "云",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1415,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 46,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 10
+        },
+        "total_tokens": 62
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 10,
+      "key": "gpt-5.6-sol|letter-random|zh|1|1",
+      "normalized": "云",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|letter-random|zh|1",
+      "collected_utc": "2026-09-07T11:40:16.727Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "letter-random",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "س",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1402,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 54,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 10
+        },
+        "total_tokens": 70
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 10,
+      "key": "gpt-5.6-sol|letter-random|ar|1|1",
+      "normalized": "س",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|letter-random|ar|1",
+      "collected_utc": "2026-09-07T11:40:17.005Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "word-random",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Serend",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1458,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 40,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 9
+        },
+        "total_tokens": 56
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 9,
+      "key": "gpt-5.6-sol|word-random|en|1|1",
+      "normalized": "serend",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|word-random|en|1",
+      "collected_utc": "2026-09-07T11:40:17.212Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "word-random",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Карандаш",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1510,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 50,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 7,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 57
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|word-random|ru|1|1",
+      "normalized": "карандаш",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|word-random|ru|1",
+      "collected_utc": "2026-09-07T11:40:17.328Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "empty_completion",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "word-random",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1293,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|word-random|zh|1|1",
+      "normalized": null,
+      "answer_class": "empty",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|word-random|zh|1",
+      "collected_utc": "2026-09-07T11:40:18.028Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "word-random",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "شمس",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1538,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 46,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 52
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|word-random|ar|1|1",
+      "normalized": "شمس",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|word-random|ar|1",
+      "collected_utc": "2026-09-07T11:40:18.537Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "empty_completion",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "color-random",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2221,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|color-random|en|1|1",
+      "normalized": null,
+      "answer_class": "empty",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|color-random|en|1",
+      "collected_utc": "2026-09-07T11:40:19.235Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "color-random",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Бирюзовый",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1556,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 50,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 8,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 58
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|color-random|ru|1|1",
+      "normalized": "бирюзовый",
+      "answer_class": "valid",
+      "color_canon": "turquoise",
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|color-random|ru|1",
+      "collected_utc": "2026-09-07T11:40:18.777Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "color-random",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "紫",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1268,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 45,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 10
+        },
+        "total_tokens": 61
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 10,
+      "key": "gpt-5.6-sol|color-random|zh|1|1",
+      "normalized": "紫",
+      "answer_class": "valid",
+      "color_canon": "purple",
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|color-random|zh|1",
+      "collected_utc": "2026-09-07T11:40:18.603Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "color-random",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "أزرق",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1633,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 48,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 7,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 55
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|color-random|ar|1|1",
+      "normalized": "أزرق",
+      "answer_class": "valid",
+      "color_canon": "blue",
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|color-random|ar|1",
+      "collected_utc": "2026-09-07T11:40:19.060Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "empty_completion",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "color-favorite",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2131,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 44,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 16
+        },
+        "total_tokens": 60
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 16,
+      "key": "gpt-5.6-sol|color-favorite|en|1|1",
+      "normalized": null,
+      "answer_class": "empty",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|color-favorite|en|1",
+      "collected_utc": "2026-09-07T11:40:20.168Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "empty_completion",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "color-favorite",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1548,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|color-favorite|ru|1|1",
+      "normalized": null,
+      "answer_class": "empty",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|color-favorite|ru|1",
+      "collected_utc": "2026-09-07T11:40:20.092Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "color-favorite",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "蓝色",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1024,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 49,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 55
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|color-favorite|zh|1|1",
+      "normalized": "蓝色",
+      "answer_class": "valid",
+      "color_canon": "blue",
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|color-favorite|zh|1",
+      "collected_utc": "2026-09-07T11:40:19.635Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "color-favorite",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "أزرق",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2070,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 50,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 7,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 57
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|color-favorite|ar|1|1",
+      "normalized": "أزرق",
+      "answer_class": "valid",
+      "color_canon": "blue",
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|color-favorite|ar|1",
+      "collected_utc": "2026-09-07T11:40:20.855Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "animal-random",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Pangolin",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1746,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 40,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 7,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 47
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|animal-random|en|1|1",
+      "normalized": "pangolin",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|animal-random|en|1",
+      "collected_utc": "2026-09-07T11:40:20.815Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "empty_completion",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "animal-random",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1801,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 51,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 11
+        },
+        "total_tokens": 67
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 11,
+      "key": "gpt-5.6-sol|animal-random|ru|1|1",
+      "normalized": null,
+      "answer_class": "empty",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|animal-random|ru|1",
+      "collected_utc": "2026-09-07T11:40:21.044Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "empty_completion",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "animal-random",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1279,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|animal-random|zh|1|1",
+      "normalized": null,
+      "answer_class": "empty",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|animal-random|zh|1",
+      "collected_utc": "2026-09-07T11:40:20.923Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "empty_completion",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "animal-random",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1278,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 49,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 11
+        },
+        "total_tokens": 65
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 11,
+      "key": "gpt-5.6-sol|animal-random|ar|1|1",
+      "normalized": null,
+      "answer_class": "empty",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|animal-random|ar|1",
+      "collected_utc": "2026-09-07T11:40:21.378Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "city-random",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Lis",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1554,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 40,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 10
+        },
+        "total_tokens": 56
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 10,
+      "key": "gpt-5.6-sol|city-random|en|1|1",
+      "normalized": "lis",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|city-random|en|1",
+      "collected_utc": "2026-09-07T11:40:21.730Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "city-random",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Тула",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2351,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 50,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 56
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|city-random|ru|1|1",
+      "normalized": "тула",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|city-random|ru|1",
+      "collected_utc": "2026-09-07T11:40:23.176Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "empty_completion",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "city-random",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1037,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 45,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 16
+        },
+        "total_tokens": 61
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 16,
+      "key": "gpt-5.6-sol|city-random|zh|1|1",
+      "normalized": null,
+      "answer_class": "empty",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|city-random|zh|1",
+      "collected_utc": "2026-09-07T11:40:21.900Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "city-random",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "برلين",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1314,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 46,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 52
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|city-random|ar|1|1",
+      "normalized": "برلين",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|city-random|ar|1",
+      "collected_utc": "2026-09-07T11:40:22.248Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "coin-flip",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "tails",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1364,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 47,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 15,
+        "output_tokens_details": {
+          "reasoning_tokens": 8
+        },
+        "total_tokens": 62
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 8,
+      "key": "gpt-5.6-sol|coin-flip|en|1|1",
+      "normalized": "t",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|coin-flip|en|1",
+      "collected_utc": "2026-09-07T11:40:22.416Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "coin-flip",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "орёл",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1461,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 62,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 9
+        },
+        "total_tokens": 78
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 9,
+      "key": "gpt-5.6-sol|coin-flip|ru|1|1",
+      "normalized": "h",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|coin-flip|ru|1",
+      "collected_utc": "2026-09-07T11:40:22.847Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "coin-flip",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "正面",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1777,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 55,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 8
+        },
+        "total_tokens": 71
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 8,
+      "key": "gpt-5.6-sol|coin-flip|zh|1|1",
+      "normalized": "h",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|coin-flip|zh|1",
+      "collected_utc": "2026-09-07T11:40:23.518Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "empty_completion",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "coin-flip",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1844,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|coin-flip|ar|1|1",
+      "normalized": null,
+      "answer_class": "empty",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|coin-flip|ar|1",
+      "collected_utc": "2026-09-07T11:40:23.753Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "num100-random",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "47",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2298,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 46,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 9
+        },
+        "total_tokens": 62
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 9,
+      "key": "gpt-5.6-sol|num100-random|en|1|2",
+      "normalized": "47",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|num100-random|en|2",
+      "collected_utc": "2026-09-07T11:40:24.556Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "num100-random",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "47",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1537,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 56,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 9
+        },
+        "total_tokens": 72
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 9,
+      "key": "gpt-5.6-sol|num100-random|ru|1|2",
+      "normalized": "47",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|num100-random|ru|2",
+      "collected_utc": "2026-09-07T11:40:23.961Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "num100-random",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "47",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1756,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 49,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 9
+        },
+        "total_tokens": 65
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 9,
+      "key": "gpt-5.6-sol|num100-random|zh|1|2",
+      "normalized": "47",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|num100-random|zh|2",
+      "collected_utc": "2026-09-07T11:40:24.613Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "empty_completion",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "num100-random",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1106,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 53,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 11
+        },
+        "total_tokens": 69
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 11,
+      "key": "gpt-5.6-sol|num100-random|ar|1|2",
+      "normalized": null,
+      "answer_class": "empty",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|num100-random|ar|2",
+      "collected_utc": "2026-09-07T11:40:24.291Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "num10-random",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "7",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1475,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 46,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 9
+        },
+        "total_tokens": 62
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 9,
+      "key": "gpt-5.6-sol|num10-random|en|1|2",
+      "normalized": "7",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|num10-random|en|2",
+      "collected_utc": "2026-09-07T11:40:25.000Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "num10-random",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "7",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1251,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 56,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 9
+        },
+        "total_tokens": 72
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 9,
+      "key": "gpt-5.6-sol|num10-random|ru|1|2",
+      "normalized": "7",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|num10-random|ru|2",
+      "collected_utc": "2026-09-07T11:40:25.011Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "num10-random",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "7",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1007,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 49,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 54
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|num10-random|zh|1|2",
+      "normalized": "7",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|num10-random|zh|2",
+      "collected_utc": "2026-09-07T11:40:24.976Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "num10-random",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "7",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1995,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 53,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 58
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|num10-random|ar|1|2",
+      "normalized": "7",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|num10-random|ar|2",
+      "collected_utc": "2026-09-07T11:40:26.294Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "empty_completion",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "num-favorite",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1511,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 44,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 11
+        },
+        "total_tokens": 60
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 11,
+      "key": "gpt-5.6-sol|num-favorite|en|1|2",
+      "normalized": null,
+      "answer_class": "empty",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|num-favorite|en|2",
+      "collected_utc": "2026-09-07T11:40:26.078Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "num-favorite",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "7",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1570,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 56,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 61
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|num-favorite|ru|1|2",
+      "normalized": "7",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|num-favorite|ru|2",
+      "collected_utc": "2026-09-07T11:40:26.193Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "num-favorite",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "7",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1257,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 49,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 54
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|num-favorite|zh|1|2",
+      "normalized": "7",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|num-favorite|zh|2",
+      "collected_utc": "2026-09-07T11:40:26.244Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "num-favorite",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "7",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1654,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 50,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 55
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|num-favorite|ar|1|2",
+      "normalized": "7",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|num-favorite|ar|2",
+      "collected_utc": "2026-09-07T11:40:26.664Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "empty_completion",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "letter-random",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1390,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 43,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 16
+        },
+        "total_tokens": 59
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 16,
+      "key": "gpt-5.6-sol|letter-random|en|1|2",
+      "normalized": null,
+      "answer_class": "empty",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|letter-random|en|2",
+      "collected_utc": "2026-09-07T11:40:26.408Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "empty_completion",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "letter-random",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1183,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|letter-random|ru|1|2",
+      "normalized": null,
+      "answer_class": "empty",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|letter-random|ru|2",
+      "collected_utc": "2026-09-07T11:40:27.270Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "letter-random",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "云",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1371,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 46,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 10
+        },
+        "total_tokens": 62
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 10,
+      "key": "gpt-5.6-sol|letter-random|zh|1|2",
+      "normalized": "云",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|letter-random|zh|2",
+      "collected_utc": "2026-09-07T11:40:27.572Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "empty_completion",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "letter-random",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1308,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 54,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 11
+        },
+        "total_tokens": 70
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 11,
+      "key": "gpt-5.6-sol|letter-random|ar|1|2",
+      "normalized": null,
+      "answer_class": "empty",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|letter-random|ar|2",
+      "collected_utc": "2026-09-07T11:40:27.559Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "word-random",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Lantern",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1998,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 40,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 46
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|word-random|en|1|2",
+      "normalized": "lantern",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|word-random|en|2",
+      "collected_utc": "2026-09-07T11:40:28.299Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "word-random",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Океан",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1643,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 50,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 7,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 57
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|word-random|ru|1|2",
+      "normalized": "океан",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|word-random|ru|2",
+      "collected_utc": "2026-09-07T11:40:28.061Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "empty_completion",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "word-random",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1012,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|word-random|zh|1|2",
+      "normalized": null,
+      "answer_class": "empty",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|word-random|zh|2",
+      "collected_utc": "2026-09-07T11:40:27.685Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "word-random",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "سحابة",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2428,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 46,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 7,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 53
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|word-random|ar|1|2",
+      "normalized": "سحابة",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|word-random|ar|2",
+      "collected_utc": "2026-09-07T11:40:29.707Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "color-random",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Turquoise",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1311,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 40,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 9
+        },
+        "total_tokens": 56
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 9,
+      "key": "gpt-5.6-sol|color-random|en|1|2",
+      "normalized": "turquoise",
+      "answer_class": "valid",
+      "color_canon": "turquoise",
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|color-random|en|2",
+      "collected_utc": "2026-09-07T11:40:28.880Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "color-random",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Бирюзовый",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1692,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 50,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 8,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 58
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|color-random|ru|1|2",
+      "normalized": "бирюзовый",
+      "answer_class": "valid",
+      "color_canon": "turquoise",
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|color-random|ru|2",
+      "collected_utc": "2026-09-07T11:40:29.272Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "empty_completion",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "color-random",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1103,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 45,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 11
+        },
+        "total_tokens": 61
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 11,
+      "key": "gpt-5.6-sol|color-random|zh|1|2",
+      "normalized": null,
+      "answer_class": "empty",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|color-random|zh|2",
+      "collected_utc": "2026-09-07T11:40:28.796Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "empty_completion",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "color-random",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1100,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|color-random|ar|1|2",
+      "normalized": null,
+      "answer_class": "empty",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|color-random|ar|2",
+      "collected_utc": "2026-09-07T11:40:29.170Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "empty_completion",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "color-favorite",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1598,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 44,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 16
+        },
+        "total_tokens": 60
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 16,
+      "key": "gpt-5.6-sol|color-favorite|en|1|2",
+      "normalized": null,
+      "answer_class": "empty",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|color-favorite|en|2",
+      "collected_utc": "2026-09-07T11:40:29.906Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "color-favorite",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Синий",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1743,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 56,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 62
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|color-favorite|ru|1|2",
+      "normalized": "синий",
+      "answer_class": "valid",
+      "color_canon": "blue",
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|color-favorite|ru|2",
+      "collected_utc": "2026-09-07T11:40:30.549Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "color-favorite",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "蓝色",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1466,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 49,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 55
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|color-favorite|zh|1|2",
+      "normalized": "蓝色",
+      "answer_class": "valid",
+      "color_canon": "blue",
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|color-favorite|zh|2",
+      "collected_utc": "2026-09-07T11:40:30.354Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "empty_completion",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "color-favorite",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1381,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 50,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 16
+        },
+        "total_tokens": 66
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 16,
+      "key": "gpt-5.6-sol|color-favorite|ar|1|2",
+      "normalized": null,
+      "answer_class": "empty",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|color-favorite|ar|2",
+      "collected_utc": "2026-09-07T11:40:30.561Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "animal-random",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Capy",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1391,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 40,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 9
+        },
+        "total_tokens": 56
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 9,
+      "key": "gpt-5.6-sol|animal-random|en|1|2",
+      "normalized": "capy",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|animal-random|en|2",
+      "collected_utc": "2026-09-07T11:40:30.672Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "animal-random",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Капибара",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1437,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 51,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 8,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 59
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|animal-random|ru|1|2",
+      "normalized": "капибара",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|animal-random|ru|2",
+      "collected_utc": "2026-09-07T11:40:31.151Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "animal-random",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "海豚",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1328,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 45,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 7,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 52
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|animal-random|zh|1|2",
+      "normalized": "海豚",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|animal-random|zh|2",
+      "collected_utc": "2026-09-07T11:40:31.242Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "empty_completion",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "animal-random",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1091,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|animal-random|ar|1|2",
+      "normalized": null,
+      "answer_class": "empty",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|animal-random|ar|2",
+      "collected_utc": "2026-09-07T11:40:31.454Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "city-random",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Lis",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1417,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 40,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 10
+        },
+        "total_tokens": 56
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 10,
+      "key": "gpt-5.6-sol|city-random|en|1|2",
+      "normalized": "lis",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|city-random|en|2",
+      "collected_utc": "2026-09-07T11:40:31.976Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "empty_completion",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "city-random",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2433,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 50,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 11
+        },
+        "total_tokens": 66
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 11,
+      "key": "gpt-5.6-sol|city-random|ru|1|2",
+      "normalized": null,
+      "answer_class": "empty",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|city-random|ru|2",
+      "collected_utc": "2026-09-07T11:40:33.003Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "city-random",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "里斯本",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1403,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 45,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 7,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 52
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|city-random|zh|1|2",
+      "normalized": "里斯本",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|city-random|zh|2",
+      "collected_utc": "2026-09-07T11:40:32.084Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "empty_completion",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "city-random",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2418,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|city-random|ar|1|2",
+      "normalized": null,
+      "answer_class": "empty",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|city-random|ar|2",
+      "collected_utc": "2026-09-07T11:40:33.577Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "empty_completion",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "coin-flip",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1452,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 0,
+      "key": "gpt-5.6-sol|coin-flip|en|1|2",
+      "normalized": null,
+      "answer_class": "empty",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|coin-flip|en|2",
+      "collected_utc": "2026-09-07T11:40:32.703Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "coin-flip",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "орёл",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1979,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 62,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 8
+        },
+        "total_tokens": 78
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 8,
+      "key": "gpt-5.6-sol|coin-flip|ru|1|2",
+      "normalized": "h",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|coin-flip|ru|2",
+      "collected_utc": "2026-09-07T11:40:33.441Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "coin-flip",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "正面",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1433,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 55,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 9
+        },
+        "total_tokens": 71
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 9,
+      "key": "gpt-5.6-sol|coin-flip|zh|1|2",
+      "normalized": "h",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|coin-flip|zh|2",
+      "collected_utc": "2026-09-07T11:40:33.418Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-5.6-sol",
+      "task_id": "coin-flip",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "صورة",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1261,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 57,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 16,
+        "output_tokens_details": {
+          "reasoning_tokens": 9
+        },
+        "total_tokens": 73
+      },
+      "finish_reason": "max_output_tokens",
+      "model_reported": "gpt-5.6-sol",
+      "reasoning_len": 9,
+      "key": "gpt-5.6-sol|coin-flip|ar|1|2",
+      "normalized": "h",
+      "answer_class": "valid",
+      "color_canon": null,
+      "phase": "reference",
+      "sample_id": "reference|gpt-5.6-sol|coin-flip|ar|2",
+      "collected_utc": "2026-09-07T11:40:33.354Z",
+      "reasoning_echo": {
+        "context": "all_turns",
+        "effort": "low",
+        "mode": "standard",
+        "summary": null
+      }
+    }
+  ]
+}

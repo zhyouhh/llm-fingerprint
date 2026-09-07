@@ -8,14 +8,16 @@
 
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, mkdirSync, writeFileSync, rmSync } from 'node:fs';
+import { mkdtempSync, mkdirSync, writeFileSync, rmSync, readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 
 import {
   referencePath, loadReference, referenceExists, availableProtocols, resolveProtocol,
-  DEFAULT_PROTOCOL, PROTOCOL_IDS,
+  DEFAULT_PROTOCOL, PROTOCOL_IDS, loadReferenceValidation,
 } from '../src/lib/reference-store.js';
+import { FINGERPRINT_PROTOCOLS } from '../src/probe/http/fingerprint-probe.js';
 import { UsageError } from '../src/lib/errors.js';
 import { screenL1 } from '../src/layers/l1-screen.js';
 import { calibrateL2 } from '../src/layers/l2-calibrate.js';
@@ -30,6 +32,30 @@ function put(root, protocol, model, body) {
   writeFileSync(referencePath(model, protocol, { root }), JSON.stringify(body));
 }
 const ref = (protocol) => ({ model: 'm', fingerprint_protocol: protocol, fingerprint: {}, samples: [] });
+
+test('independent validation is tied to the exact candidate files and collection parameters', () => {
+  const root = makeRoot();
+  const protocol = 'responses-low-32';
+  try {
+    assert.equal(loadReferenceValidation(protocol, { root }), null);
+    put(root, protocol, 'm', ref(protocol));
+    const validation = { fingerprint_protocol: protocol, fingerprint_params: FINGERPRINT_PROTOCOLS[protocol].params,
+      dry_run: false, reference_sha256: { m: createHash('sha256')
+        .update(readFileSync(referencePath('m', protocol, { root }))).digest('hex') } };
+    const save = (value) => writeFileSync(path.join(root, protocol, 'validation.json'), JSON.stringify(value));
+    save(validation);
+    assert.deepEqual(loadReferenceValidation(protocol, { root }), validation);
+    save({ ...validation, dry_run: true });
+    assert.throws(() => loadReferenceValidation(protocol, { root }), /provenance/);
+    save({ ...validation, fingerprint_params: FINGERPRINT_PROTOCOLS['responses-low'].params });
+    assert.throws(() => loadReferenceValidation(protocol, { root }), /parameters/);
+    save(validation);
+    put(root, protocol, 'm', { ...ref(protocol), reps: 20 });
+    assert.throws(() => loadReferenceValidation(protocol, { root }), /stale/);
+    put(root, protocol, 'extra', { ...ref(protocol), model: 'extra' });
+    assert.throws(() => loadReferenceValidation(protocol, { root }), /candidate library/);
+  } finally { rmSync(root, { recursive: true, force: true }); }
+});
 
 test('a reference is addressed by model AND protocol, so the two wires cannot share a file', () => {
   const root = makeRoot();

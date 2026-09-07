@@ -7,11 +7,11 @@
 // tell apart, and by how much. A relay's measured distribution can then be placed on it —
 // whichever model it lands on top of is what the relay is serving.
 import path from 'node:path';
-import { readdirSync, existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { parseArgs, runMain } from '../src/lib/cli.js';
 import { modelMatrix, classifyPair } from '../src/layers/model-matrix.js';
-import { referencePath, loadReferenceChecks, DEFAULT_REFERENCE_ROOT, PROTOCOL_IDS } from '../src/lib/reference-store.js';
+import { loadAllReferences, loadReferenceChecks, loadReferenceValidation, DEFAULT_REFERENCE_ROOT, PROTOCOL_IDS } from '../src/lib/reference-store.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const args = parseArgs();
@@ -21,7 +21,7 @@ const USAGE = `node scripts/model-matrix.js [--fp-protocol P] [--json <file>]
   --fp-protocol P  chat | responses | responses-low（默认 responses）
   --json <file>    同时写出 JSON，供 UI 用
 
-0 请求。对角线是各模型**自己的噪声地板**——某格 ≤ 该行对角线 = 两个模型分不出来。`;
+0 请求。对角线是各模型自己的噪声地板；两两判定用该对共有格子的地板。`;
 
 const protocol = args['fp-protocol'] === true ? 'responses' : (args['fp-protocol'] ?? 'responses');
 if (!PROTOCOL_IDS.includes(protocol)) {
@@ -38,20 +38,15 @@ await runMain(async () => {
   // `genuine-<model>.json` only — the dated files beside them are backups of earlier
   // collections of the SAME model, and including them would put a model next to its own
   // past self and read as two models.
-  const models = readdirSync(dir)
-    .filter((f) => /^genuine-.+\.json$/.test(f) && !/\.\d{4}-\d{2}-\d{2}(-\d+)?\.json$/.test(f))
-    .map((f) => f.replace(/^genuine-|\.json$/g, ''))
-    .sort();
+  const refs = loadAllReferences(protocol);
+  const models = refs.map((r) => r.model);
   if (models.length < 2) {
     console.error(`only ${models.length} reference on this wire — a matrix needs at least two.`);
     process.exit(2);
   }
 
-  const refs = models.map((m) => {
-    const j = JSON.parse(readFileSync(referencePath(m, protocol), 'utf8'));
-    return { model: m, fingerprint: j.fingerprint, samples: j.samples, reps: j.reps ?? 30, collected: j.collected_utc };
-  });
   const m = modelMatrix(refs);
+  const validation = loadReferenceValidation(protocol);
   const coverageChecks = loadReferenceChecks(protocol).filter((check) => !models.includes(check.model));
   const { matrix, floors, pairFloors, cells } = m;
 
@@ -95,11 +90,17 @@ await runMain(async () => {
   }
 
   if (coverageChecks.length) {
-    console.log('\n已检查、尚无可比指纹的型号（不计入距离矩阵）:');
+    console.log('\n已检查、在此口径下无可比指纹的型号（不计入距离矩阵）:');
     for (const check of coverageChecks) {
       console.log(`  ${check.model} (${check.checked_utc.slice(0, 10)}): ${check.summary}`);
       console.log(`    ${check.detail}`);
     }
+  }
+
+  if (validation) {
+    console.log(`\n独立复测（仅限本口径的 ${models.length} 个候选）: ${validation.validation_complete ? '采集完成' : '采集未完成'}`);
+    for (const check of validation.checks) console.log(`  ${check.model}: ${check.collected_samples}/${check.planned_samples}，` +
+      `有效 ${(check.valid_rate * 100).toFixed(2)}%，指认 ${check.identification.model ?? '证据不足'}`);
   }
 
   if (args.json) {
@@ -113,7 +114,8 @@ await runMain(async () => {
       // silently discards whatever it has not been told about yet.
       ...m,
       coverage_checks: coverageChecks,
-      collected: refs.map((r) => r.collected), pairs,
+      validation,
+      collected: refs.map((r) => r.collected_utc), pairs,
     }, null, 2)}\n`);
     console.log(`\n  saved ${out}`);
   }

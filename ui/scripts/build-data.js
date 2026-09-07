@@ -17,11 +17,11 @@
 // bit. That check is the whole point of the file — it is this project's
 // 「比较两侧口径不一致会静默失效」 lesson applied to its own build step.
 
-import { readdirSync, readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
+import { readdirSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { PROTOCOL_IDS, isDatedSnapshot, loadReferenceChecks } from '../../src/lib/reference-store.js';
+import { PROTOCOL_IDS, isDatedSnapshot, loadReference, loadReferenceChecks, loadReferenceValidation } from '../../src/lib/reference-store.js';
 import { selectCells, calibrateL1Thresholds } from '../../src/probe/cells.js';
 import { noiseFloor, validAnswersByCell } from '../../src/stats/noise.js';
 import { modelMatrix } from '../../src/layers/model-matrix.js';
@@ -167,7 +167,7 @@ for (const protocol of PROTOCOL_IDS) {
     console.log(`${protocol}: no references, skipping`);
     continue;
   }
-  const fulls = entries.map((e) => JSON.parse(readFileSync(e.file, 'utf8')));
+  const fulls = entries.map((e) => loadReference(e.model, protocol));
   const leans = fulls.map(slim);
 
   const declared = fulls.filter((f) => (f.fingerprint_protocol ?? 'chat') !== protocol);
@@ -199,8 +199,11 @@ for (const protocol of PROTOCOL_IDS) {
   matrices[protocol] = {
     ...mLean,
     coverage_checks: loadReferenceChecks(protocol).filter((check) => !mLean.models.includes(check.model)),
+    validation: loadReferenceValidation(protocol),
     collected: leans.map((r) => r.collected_utc),
     reps: leans.map((r) => r.reps),
+    sample_counts: fulls.map((r) => r.samples.length),
+    valid_rates: leans.map((r) => r.valid_rate),
     cell_counts: leans.map((r) => Object.keys(r.fingerprint).length),
   };
 }

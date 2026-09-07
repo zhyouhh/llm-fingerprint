@@ -17,6 +17,7 @@ const PROTOCOL = 'responses';
 export async function view() {
   const matrices = await loadMatrix();
   const m = matrices[PROTOCOL];
+  const low = matrices['responses-low-32'];
   const refs = await referencesFor(PROTOCOL);
 
   const pairs = [];
@@ -38,15 +39,22 @@ export async function view() {
     h('h1', { style: { fontSize: 'var(--step-3)', fontWeight: '300', margin: 'var(--gap-2) 0 var(--gap-2)' } },
       '这个方法分得开哪些型号'),
     h('p.muted.prose',
-      '官方 API 上能采到指纹的 ', h('strong', String(m.models.length)), ' 个现代型号，两两之间的距离。',
+      '官方 API 的指纹按采样口径分别展示。关闭推理的地图覆盖 ', h('strong', String(m.models.length)), ' 个型号。',
       '判定一个中转「不是 sol」之前，得先知道 sol 和它的邻居本来隔多远——这张表就是那个尺度。'),
 
-    ...(m.coverage_checks ?? []).map((check) => h('div.note', { style: { marginTop: 'var(--gap-3)' } },
+    low ? lowMap(low) : null,
+
+    ...(m.coverage_checks ?? []).filter((check) => !low?.models.includes(check.model)).map((check) => h('div.note', { style: { marginTop: 'var(--gap-3)' } },
       h('div.note-title', check.model, ' · 尚无可比指纹'),
       h('p', check.summary),
       h('p', check.detail),
       h('p.faint', `官方 API 实测 ${check.checked_utc.slice(0, 10)} · `,
         h('a', { href: check.documentation_url, target: '_blank', rel: 'noopener' }, '官方模型规格')))),
+
+    h('div.section-head', { style: { marginTop: 'var(--gap-5)' } },
+      h('div.eyebrow', '关闭推理 · Responses / none'),
+      h('h2.section-title', `${m.models.length} 型号地图`),
+      h('p.muted', '每次最多 16 个输出 token；这张表只比较同为 none 档的指纹。')),
 
     h('div.grid-3', { style: { marginTop: 'var(--gap-4)' } },
       h('div.card', h('div.stat',
@@ -86,6 +94,49 @@ export async function view() {
     await examples(refs, m));
 }
 
+/** Low effort has its own candidate universe. A held-out match is scoped to that
+ * universe, and an unfinished holdout must never be presented as a completed test. */
+function lowMap(m) {
+  const validation = m.validation;
+  const checks = validation?.checks ?? [];
+  const matched = checks.filter((c) => c.collected_samples === c.planned_samples &&
+    c.identification?.model === c.model && !c.identification.withheld).length;
+  const distance = m.matrix[0][1];
+  const floor = m.pairFloors[0][1];
+  const complete = validation?.validation_complete === true;
+  const total = checks.reduce((n, c) => n + c.collected_samples, 0);
+  return h('section.section', { id: 'astra-low' },
+    h('div.section-head',
+      h('div.eyebrow', '新增 · Responses / low'),
+      h('h2.section-title', 'Astra 与 Sol · 独立低档地图'),
+      h('p.muted.prose', 'Astra 不接受 none；两边都使用 low 档、最多 32 个输出 token。',
+        '以下比较只覆盖 Astra 和 Sol，不能与下方 none 地图直接拼接，也不能排除库外型号。')),
+    h('div.grid-3',
+      h('div.card', h('div.stat',
+        h('div.stat-label', '两型号相隔'),
+        h('div.stat-value', `${fmt(distance / floor, 1)}×`),
+        h('div.stat-note', '该对共有格子的噪声地板'),
+        h('div.stat-note.faint', `JSD ${fmt(distance)} ÷ 地板 ${fmt(floor)}`))),
+      h('div.card', h('div.stat',
+        h('div.stat-label', '参照采样'),
+        h('div.stat-value', `${m.sample_counts?.reduce((n, x) => n + x, 0) ?? '—'} 次`),
+        ...m.models.map((model, i) => h('div.stat-note',
+          `${short(model)}：每格 ${m.reps[i]} 次，有效 ${fmt(m.valid_rates[i] * 100, 2)}%`)))),
+      h('div.card', h('div.stat',
+        h('div.stat-label', '另一批样本独立复测'),
+        h('div.stat-value', complete ? `${matched}/${checks.length} 认回` : '尚未完成'),
+        h('div.stat-note', `已采 ${total} 次，未复用参照样本`),
+        h('div.stat-note.faint', '仅在这两个候选中检验')))),
+    h('div', { style: { marginTop: 'var(--gap-3)', maxWidth: '640px' } }, heatmap(m)),
+    validation ? h('div.note', { style: { marginTop: 'var(--gap-3)' } },
+      h('div.note-title', `官方 API 独立复测 · ${validation.checked_utc.slice(0, 10)}`),
+      ...checks.map((c) => h('p',
+        `${short(c.model)}：${c.collected_samples}/${c.planned_samples} 次，有效 ${fmt(c.valid_rate * 100, 2)}%；`,
+        c.identification?.model ? `判为 ${short(c.identification.model)}。` : '当前证据不足以指认。')),
+      h('p.faint', '这是同日两批采样的结果；跨日期稳定性与其他低档型号尚未验证。',
+        '网页的实时检测仍使用下方 none 库。')) : null);
+}
+
 /**
  * Show the closest pair as answers, not numbers. "0.14 apart" means nothing until you see
  * that they agree on 34 cells and disagree on 5.
@@ -103,7 +154,7 @@ async function examples(refs, m) {
       const changed = grid.setModel(e.target.value);
       diff.replaceChildren(changed.length
         ? h('span', h('strong', `${changed.length} 格`), ' 换了答案')
-        : h('span', '这 16 格全部相同'));
+        : h('span', `这 ${cells.length} 格全部相同`));
     },
   }, ...models.map((mm) => h('option', { value: mm }, mm)));
 
@@ -116,7 +167,7 @@ async function examples(refs, m) {
         '后面那 4 格从头到尾不动——它们对这批模型没有鉴别力，L2 会自动把这类死格剔掉，',
         '把采样预算全花在会动的格子上。'),
       h('p.muted', { style: { fontSize: 'var(--step--1)', maxWidth: '62ch' } },
-        '也说明伪造为什么难：要冒充一个型号，得同时匹配 40 格 × 4 种语言的完整分布，',
+        '也说明伪造为什么难：要冒充一个型号，得同时匹配 10 道题 × 4 种语言、共 40 格的完整分布，',
         '包括在哪些格子上应该跟别人一样。')),
     h('div.hero-demo', { style: { marginTop: 0 } },
       h('div.demo-bar', h('span.demo-label', '模型'), picker, diff),

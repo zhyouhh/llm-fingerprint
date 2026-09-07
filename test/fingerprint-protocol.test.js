@@ -20,6 +20,8 @@ test('a protocol mismatch is refused, loudly', () => {
   assert.throws(() => assertSameProtocol(undefined, 'responses'), /protocol mismatch/);
   assert.throws(() => assertSameProtocol('responses', 'responses-low'), /protocol mismatch/);
   assert.throws(() => assertSameProtocol('responses-low', 'responses'), /protocol mismatch/);
+  assert.throws(() => assertSameProtocol('responses-low', 'responses-low-32'), /protocol mismatch/);
+  assert.throws(() => assertSameProtocol('responses-low-32', 'responses-low'), /protocol mismatch/);
 });
 
 test('the Responses fingerprint body is frozen, like I-1 freezes the chat one', async () => {
@@ -55,10 +57,21 @@ test('the chat probe still sends the paper body', async () => {
 });
 
 test('protocols are declared with what they actually send', () => {
-  assert.deepEqual(Object.keys(FINGERPRINT_PROTOCOLS), ['chat', 'responses', 'responses-low']);
+  assert.deepEqual(Object.keys(FINGERPRINT_PROTOCOLS), ['chat', 'responses', 'responses-low', 'responses-low-32']);
   assert.deepEqual(FINGERPRINT_PROTOCOLS.chat.params.reasoning, { enabled: false });
   assert.deepEqual(FINGERPRINT_PROTOCOLS.responses.params.reasoning, { effort: 'none' });
   assert.throws(() => fingerprintProbeFactory('grpc'), /unknown fingerprint protocol/);
+});
+
+test('the wider low profile sends its own output cap without changing the old profile', async () => {
+  const stub = await startStub([{ json: responsesOk('47') }]);
+  try {
+    await fingerprintProbeFactory('responses-low-32')({ baseUrl: stub.baseUrl, apiKey: 'k', retry: FAST })
+      ({ model: 'gpt-5.6-sol', system: 'SYS', user: 'USR' });
+    assert.equal(stub.received[0].json.max_output_tokens, 32);
+    assert.equal(stub.received[0].json.reasoning.effort, 'low');
+    assert.equal(FINGERPRINT_PROTOCOLS['responses-low'].params.max_output_tokens, 16);
+  } finally { await stub.close(); }
 });
 
 test('the low profile changes only effort and cannot silently use the none probe', async () => {

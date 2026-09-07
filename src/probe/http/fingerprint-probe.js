@@ -41,6 +41,11 @@ export const FINGERPRINT_PROTOCOLS = Object.freeze({
     params: { max_output_tokens: 16, reasoning: { effort: 'low' }, store: false },
     note: 'low-effort reference; compare only with responses-low, never with effort:none',
   },
+  'responses-low-32': {
+    id: 'responses-low-32',
+    params: { max_output_tokens: 32, reasoning: { effort: 'low' }, store: false },
+    note: 'low-effort, 32-token reference; separate from both low/16 and none/16',
+  },
 });
 
 /** Wrap a Responses client in the fingerprint probe interface ({model, system, user}). */
@@ -64,13 +69,14 @@ function responsesProbe(cfg, params) {
 }
 
 /**
- * @param {'chat'|'responses'|'responses-low'} protocol
+ * @param {'chat'|'responses'|'responses-low'|'responses-low-32'} protocol
  * @returns {(cfg: object) => Function}
  */
 export function fingerprintProbeFactory(protocol) {
   if (protocol === 'chat') return createChatProbe;
   if (protocol === 'responses') return createResponsesFingerprintProbe;
   if (protocol === 'responses-low') return (cfg) => responsesProbe(cfg, FINGERPRINT_PROTOCOLS['responses-low'].params);
+  if (protocol === 'responses-low-32') return (cfg) => responsesProbe(cfg, FINGERPRINT_PROTOCOLS['responses-low-32'].params);
   throw new Error(`unknown fingerprint protocol: ${protocol}`);
 }
 
