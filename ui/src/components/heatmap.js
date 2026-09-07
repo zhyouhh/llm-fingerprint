@@ -49,7 +49,7 @@ const CLASS_LABEL = Object.freeze({
  * @param {{models, matrix, floors, cells}} m  the precomputed map for one protocol
  * @param {{onSelect?: (a: string, b: string) => void, highlight?: string}} [opts]
  */
-export function heatmap(m, { highlight = null } = {}) {
+export function heatmap(m, { highlight = null, compact = false } = {}) {
   const n = m.models.length;
   const readout = h('div.hm-readout', h('span.hm-readout-hint', '把指针放到格子上看这一对的数'));
 
@@ -118,7 +118,7 @@ export function heatmap(m, { highlight = null } = {}) {
       h('span.hm-class', { dataset: { klass } }, i === j ? '自身噪声' : (CLASS_LABEL[klass] ?? klass)));
   }
 
-  return h('div.hm', grid, readout, legend());
+  return h('div.hm', { class: compact ? 'hm-compact' : '' }, grid, readout, legend());
 }
 
 function legend() {

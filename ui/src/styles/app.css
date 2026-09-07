@@ -433,6 +433,10 @@ code, kbd { font-family: var(--font-mono); font-size: 0.9em; }
 }
 .hm-cell:hover, .hm-cell:focus-visible { outline-color: var(--ink); z-index: 1; }
 .hm-num { font-size: 0.625rem; font-weight: 600; }
+.hm-compact .hm-grid { max-width: 320px; }
+.hm-compact .hm-col-label { height: 28px; }
+.hm-compact .hm-col-label span { writing-mode: horizontal-tb; transform: none; }
+.hm-compact .hm-num { font-size: 1rem; }
 
 /* Ink follows the band, not a blend mode. `mix-blend-mode: luminosity` produced dark
    digits on the dark end of the ramp — unreadable exactly where the values are largest. */

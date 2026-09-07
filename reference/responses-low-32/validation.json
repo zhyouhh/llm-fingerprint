@@ -1,0 +1,136 @@
+{
+  "fingerprint_protocol": "responses-low-32",
+  "fingerprint_params": {
+    "max_output_tokens": 32,
+    "reasoning": {
+      "effort": "low"
+    },
+    "store": false
+  },
+  "checked_utc": "2026-09-07T12:03:22.006Z",
+  "dry_run": false,
+  "scope": "Astra versus Sol only; this does not establish identity against models absent from this low-effort library.",
+  "validation_complete": true,
+  "budget": {
+    "limit_usd": 1.955552,
+    "accounted_usd": 1.756206,
+    "measured_usd": 1.756206,
+    "unresolved_reservations": 0,
+    "completed_requests": 2800
+  },
+  "reused_pilot_samples": 0,
+  "prior_budget": {
+    "journal_sha256": "7e342c715ab9606cc0121ce96c7da3bd43efeae9e5b733bedaee71305cf941e9",
+    "limit_usd": 2,
+    "accounted_usd": 0.044448,
+    "measured_usd": 0.044448,
+    "unresolved_reservations": 0,
+    "completed_requests": 120
+  },
+  "total_accounted_usd": 1.800654,
+  "reference_sha256": {
+    "gpt-6-astra": "d9f4c5282b7a932c9ac63ff24f1210e19565716ef0bf5b6d97a6552949befa62",
+    "gpt-5.6-sol": "1cc1e6e850ca72f21c08db3bf2f6e09d337e3e3e527805388db6c9b10ac48934"
+  },
+  "matrix": {
+    "models": [
+      "gpt-6-astra",
+      "gpt-5.6-sol"
+    ],
+    "matrix": [
+      [
+        0.025016657385014997,
+        0.21141050180053056
+      ],
+      [
+        0.21141050180053056,
+        0.03377391649200859
+      ]
+    ],
+    "floors": [
+      0.025016657385014997,
+      0.03377391649200859
+    ],
+    "pairFloors": [
+      [
+        0.025016657385014997,
+        0.03377391649200859
+      ],
+      [
+        0.03377391649200859,
+        0.03377391649200859
+      ]
+    ],
+    "cells": [
+      [
+        40,
+        39
+      ],
+      [
+        39,
+        39
+      ]
+    ],
+    "live": [
+      [
+        0,
+        27
+      ],
+      [
+        27,
+        0
+      ]
+    ]
+  },
+  "pair_class": "distinct",
+  "checks": [
+    {
+      "model": "gpt-6-astra",
+      "planned_samples": 600,
+      "collected_samples": 600,
+      "valid_rate": 0.99,
+      "identification": {
+        "nearest": "gpt-6-astra",
+        "distance": 0.0365556755137679,
+        "runner_up": "gpt-5.6-sol",
+        "runner_up_distance": 0.2048067095197189,
+        "separation": 5.2285167561823584,
+        "separation_lo": 3.625038664670268,
+        "rank_stability": 1,
+        "floor": 0.03917109173984174,
+        "cells": 39,
+        "dropped_candidates": [],
+        "refuted_by": [],
+        "reference_age_days": null,
+        "model": "gpt-6-astra",
+        "impostor": false,
+        "leaning": false,
+        "withheld": null
+      }
+    },
+    {
+      "model": "gpt-5.6-sol",
+      "planned_samples": 600,
+      "collected_samples": 600,
+      "valid_rate": 0.9816666666666667,
+      "identification": {
+        "nearest": "gpt-5.6-sol",
+        "distance": 0.06725662754749334,
+        "runner_up": "gpt-6-astra",
+        "runner_up_distance": 0.212872728366455,
+        "separation": 3.1650818087204073,
+        "separation_lo": 2.4396322950262888,
+        "rank_stability": 1,
+        "floor": 0.039070353849600635,
+        "cells": 39,
+        "dropped_candidates": [],
+        "refuted_by": [],
+        "reference_age_days": null,
+        "model": "gpt-5.6-sol",
+        "impostor": false,
+        "leaning": false,
+        "withheld": null
+      }
+    }
+  ]
+}

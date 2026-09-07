@@ -35,7 +35,7 @@ const USAGE = `node scripts/refresh-reference.js --endpoint <id> --model M [--ce
   --cells full     重采论文 paper-1 全部 40 格（1200 次）—— L2 精度靠这个
                    L2 对「格子」做 bootstrap，6 个格子的区间再怎么加采样也窄不下来
   --reps N         每格次数（默认 30，与既有参照同口径）
-  --fp-protocol P  chat（默认）| responses（none）| responses-low（low，独立参照）
+  --fp-protocol P  chat（默认）| responses（none/16）| responses-low（low/16）| responses-low-32（low/32）
 
 ⚠️ 不同协议或推理档位的分布不可混比，参照与待测必须用同一种。文件会记下它，比较时会校验。`;
 

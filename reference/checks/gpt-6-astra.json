@@ -213,7 +213,9 @@
     "pricing_url": "https://developers.openai.com/api/docs/models/gpt-6-astra",
     "basis": "USD 10 / 1M input tokens; USD 50 / 1M output tokens. Successful diagnostic requests only; this is an estimate, not an account balance or invoice."
   },
-  "status": "needs_separate_calibration",
-  "summary": "API 可调用；不支持现有地图要求的关闭推理模式，尚无可比指纹。",
-  "detail": "low 档下同一格的 3 次 16-token 试采均正常回答，报告推理 token 为 0；另一次 256-token 诊断也正常。低档指纹有望可采，但需要同口径补采对照、校准后再比较。"
+  "status": "separate_profile_validated",
+  "summary": "不支持 none 口径；另有 low / 32 的 Astra 与 Sol 独立地图。",
+  "detail": "两型号以相同 low / 32 参数各采 800 次参照、另各采 600 次独立复测，均认回原型号。该低档结果仅覆盖 Astra 与 Sol，不与此处 none 矩阵混比。",
+  "separate_fingerprint_protocol": "responses-low-32",
+  "coverage_updated_utc": "2026-09-07T12:03:22.006Z"
 }

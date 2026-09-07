@@ -107,18 +107,24 @@ node scripts/refresh-reference.js --endpoint <正版 id> --model <m> --cells ful
 **这 10 个两两可分**：45 对里最近的一对（`gpt-5.3-codex ↔ gpt-5.4` = 0.143）仍是噪声地板的
 4.6 倍。跑 `node scripts/model-matrix.js` 看完整地图。
 
-**2026-09-07 补测 GPT-6 Astra**：官方 API 可调用，但明确拒绝现有指纹口径的 `effort:'none'`。
-`low + 16 token` 单格试采 3/3 有回答、报告推理 token 为 0，说明有希望采集低档指纹；
-尚需同口径的对照与校准，不能与已有的关闭推理指纹直接混比。地图列出这项覆盖状态，
-可比型号仍为 10 个。四次生成估算共 $0.00284；[原始实测记录](./reference/checks/gpt-6-astra.json)。
-随后 `low + 16 token` 扩至 40 格 × 3 次，120 次均有回答、119 次有效、无推理 token，
-该轮约 $0.09365（[原始样本](./reference/checks/evidence/2026-09-07-astra-low-pilot.json)）。
-每格 3 次尚不足以建立正式参照。Sol／Luna／Terra 同日用 `none` 复测均返回 200 并回显 `none`
-（[响应记录](./reference/checks/evidence/2026-09-07-existing-none.json)）。
+**2026-09-07 补测 GPT-6 Astra**：新增独立的 `responses-low-32` 地图，Astra 和 Sol
+都用 `low` 档、最多 32 个输出 token，分别采 40 格 × 20 次参照。
+两份参照有效率为 99.13% / 98.00%，39 个共同格满足样本下限。
+各模型另采 600 次独立复测，均认回各自型号；新增费用估算 **$1.800654**（含失败预检）。
+原有 10 型号 none 地图仍然独立；不能把两套距离合成一个 11 型号排名。
 
-⚠️ **指纹层有两条协议，参照与待测必须一致**（代码会拦）。默认 `chat`（论文口径）；
-要拿 **OpenAI 官方 API** 当参照就得加 `--fp-protocol responses`——官方不接受 chat 口径
-依赖的那个 OpenRouter 扩展参数。理由见 CLAUDE.md。
+选择 32 token 是实测结果：Astra 的 low / 16 pilot 虽有 119/120 有效，
+Sol 的同口径预检却只有 81/120（67.5%），触发质量门槛而停止。改为 32 token 后
+两边预检均通过。Sol／Luna／Terra 同日 `none` 复测均成功，旧 none 参照仍有依据。
+采样方案、成本控制与原始证据见 [本次实验记录](./docs/experiments/2026-09-07-astra-map.md)。
+
+```bash
+node scripts/model-matrix.js --fp-protocol responses-low-32   # 离线查看 Astra / Sol 地图
+```
+
+⚠️ **协议、推理档位和输出上限共同定义口径，参照与待测必须一致**（代码会拦）。
+`chat` 为论文口径；`responses` 为 none / 16；`responses-low` 为 low / 16 试采口径；
+`responses-low-32` 为本次正式低档口径。网页实时检测仍使用 `responses` 的 10 型号库。
 
 ## 能查 / 不能查
 

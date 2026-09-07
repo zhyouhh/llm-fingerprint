@@ -127,7 +127,7 @@ function lowMap(m) {
         h('div.stat-value', complete ? `${matched}/${checks.length} 认回` : '尚未完成'),
         h('div.stat-note', `已采 ${total} 次，未复用参照样本`),
         h('div.stat-note.faint', '仅在这两个候选中检验')))),
-    h('div', { style: { marginTop: 'var(--gap-3)', maxWidth: '640px' } }, heatmap(m)),
+    h('div', { style: { marginTop: 'var(--gap-3)' } }, heatmap(m, { compact: true })),
     validation ? h('div.note', { style: { marginTop: 'var(--gap-3)' } },
       h('div.note-title', `官方 API 独立复测 · ${validation.checked_utc.slice(0, 10)}`),
       ...checks.map((c) => h('p',
