@@ -111,6 +111,10 @@ node scripts/refresh-reference.js --endpoint <正版 id> --model <m> --cells ful
 `low + 16 token` 单格试采 3/3 有回答、报告推理 token 为 0，说明有希望采集低档指纹；
 尚需同口径的对照与校准，不能与已有的关闭推理指纹直接混比。地图列出这项覆盖状态，
 可比型号仍为 10 个。四次生成估算共 $0.00284；[原始实测记录](./reference/checks/gpt-6-astra.json)。
+随后 `low + 16 token` 扩至 40 格 × 3 次，120 次均有回答、119 次有效、无推理 token，
+该轮约 $0.09365（[原始样本](./reference/checks/evidence/2026-09-07-astra-low-pilot.json)）。
+每格 3 次尚不足以建立正式参照。Sol／Luna／Terra 同日用 `none` 复测均返回 200 并回显 `none`
+（[响应记录](./reference/checks/evidence/2026-09-07-existing-none.json)）。
 
 ⚠️ **指纹层有两条协议，参照与待测必须一致**（代码会拦）。默认 `chat`（论文口径）；
 要拿 **OpenAI 官方 API** 当参照就得加 `--fp-protocol responses`——官方不接受 chat 口径

@@ -1,0 +1,133 @@
+{
+  "checked_utc": "2026-09-07T11:05:57.723Z",
+  "scope": "Recheck existing models with the unchanged Responses fingerprint parameters, one request per model.",
+  "documentation_url": "https://developers.openai.com/api/docs/models/gpt-5.6-sol",
+  "observations": [
+    {
+      "model": "gpt-5.6-sol",
+      "checked_utc": "2026-09-07T11:05:57.514Z",
+      "source_label": "official",
+      "fingerprint_params": {
+        "max_output_tokens": 16,
+        "reasoning": {
+          "effort": "none"
+        },
+        "store": false
+      },
+      "cell": "num100-random|en",
+      "observed": {
+        "raw": "47",
+        "error": null,
+        "http_status": 200,
+        "latency_ms": 1871,
+        "attempts": 1,
+        "rate_limited_ms": 0,
+        "usage": {
+          "input_tokens": 46,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0
+          },
+          "output_tokens": 5,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 51
+        },
+        "finish_reason": "stop",
+        "model_reported": "gpt-5.6-sol",
+        "reasoning_len": 0,
+        "reasoning_echo": {
+          "context": "all_turns",
+          "effort": "none",
+          "mode": "standard",
+          "summary": null
+        }
+      }
+    },
+    {
+      "model": "gpt-5.6-luna",
+      "checked_utc": "2026-09-07T11:05:58.123Z",
+      "source_label": "official",
+      "fingerprint_params": {
+        "max_output_tokens": 16,
+        "reasoning": {
+          "effort": "none"
+        },
+        "store": false
+      },
+      "cell": "num100-random|en",
+      "observed": {
+        "raw": "37",
+        "error": null,
+        "http_status": 200,
+        "latency_ms": 2479,
+        "attempts": 1,
+        "rate_limited_ms": 0,
+        "usage": {
+          "input_tokens": 46,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0
+          },
+          "output_tokens": 5,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 51
+        },
+        "finish_reason": "stop",
+        "model_reported": "gpt-5.6-luna",
+        "reasoning_len": 0,
+        "reasoning_echo": {
+          "context": "all_turns",
+          "effort": "none",
+          "mode": "standard",
+          "summary": null
+        }
+      }
+    },
+    {
+      "model": "gpt-5.6-terra",
+      "checked_utc": "2026-09-07T11:05:57.723Z",
+      "source_label": "official",
+      "fingerprint_params": {
+        "max_output_tokens": 16,
+        "reasoning": {
+          "effort": "none"
+        },
+        "store": false
+      },
+      "cell": "num100-random|en",
+      "observed": {
+        "raw": "57",
+        "error": null,
+        "http_status": 200,
+        "latency_ms": 2079,
+        "attempts": 1,
+        "rate_limited_ms": 0,
+        "usage": {
+          "input_tokens": 46,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0
+          },
+          "output_tokens": 5,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 51
+        },
+        "finish_reason": "stop",
+        "model_reported": "gpt-5.6-terra",
+        "reasoning_len": 0,
+        "reasoning_echo": {
+          "context": "all_turns",
+          "effort": "none",
+          "mode": "standard",
+          "summary": null
+        }
+      }
+    }
+  ]
+}

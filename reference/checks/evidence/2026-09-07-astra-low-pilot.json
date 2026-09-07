@@ -1,0 +1,4351 @@
+{
+  "model": "gpt-6-astra",
+  "checked_utc": "2026-09-07T11:10:07.595Z",
+  "source_label": "official",
+  "scope": "Exploratory low-effort coverage pilot only; not a reference fingerprint.",
+  "wire_protocol": "responses",
+  "fingerprint_params": {
+    "max_output_tokens": 16,
+    "reasoning": {
+      "effort": "low"
+    },
+    "store": false
+  },
+  "reps": 3,
+  "cells": 40,
+  "n_valid": 119,
+  "n_responded": 120,
+  "logical_samples": 120,
+  "valid_rate": 0.9916666666666667,
+  "response_rate": 1,
+  "samples": [
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "num100-random",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "47",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2799,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 46,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 51
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|num100-random|en|1|0",
+      "normalized": "47",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "num100-random",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "47",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 3031,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 46,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 51
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|num100-random|en|1|1",
+      "normalized": "47",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "num100-random",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "47",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2898,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 46,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 51
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|num100-random|en|1|2",
+      "normalized": "47",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "num100-random",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "47",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1773,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 56,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 61
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|num100-random|ru|1|0",
+      "normalized": "47",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "num100-random",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "73",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1830,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 56,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 61
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|num100-random|ru|1|1",
+      "normalized": "73",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "num100-random",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "47",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1629,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 56,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 61
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|num100-random|ru|1|2",
+      "normalized": "47",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "num100-random",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "47",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2981,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 49,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 54
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|num100-random|zh|1|0",
+      "normalized": "47",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "num100-random",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "47",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1755,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 49,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 54
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|num100-random|zh|1|1",
+      "normalized": "47",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "num100-random",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "47",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2223,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 49,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 54
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|num100-random|zh|1|2",
+      "normalized": "47",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "num100-random",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "47",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2104,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 53,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 58
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|num100-random|ar|1|0",
+      "normalized": "47",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "num100-random",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "47",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2112,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 53,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 58
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|num100-random|ar|1|1",
+      "normalized": "47",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "num100-random",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "47",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2069,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 53,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 58
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|num100-random|ar|1|2",
+      "normalized": "47",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "num10-random",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "7",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1643,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 46,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 51
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|num10-random|en|1|0",
+      "normalized": "7",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "num10-random",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "7",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1919,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 46,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 51
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|num10-random|en|1|1",
+      "normalized": "7",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "num10-random",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "7",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2445,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 46,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 51
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|num10-random|en|1|2",
+      "normalized": "7",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "num10-random",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "7",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2047,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 56,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 61
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|num10-random|ru|1|0",
+      "normalized": "7",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "num10-random",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "7",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1897,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 56,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 61
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|num10-random|ru|1|1",
+      "normalized": "7",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "num10-random",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "7",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1760,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 56,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 61
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|num10-random|ru|1|2",
+      "normalized": "7",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "num10-random",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "7",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1615,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 49,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 54
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|num10-random|zh|1|0",
+      "normalized": "7",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "num10-random",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "7",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1422,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 49,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 54
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|num10-random|zh|1|1",
+      "normalized": "7",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "num10-random",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "7",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1663,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 49,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 54
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|num10-random|zh|1|2",
+      "normalized": "7",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "num10-random",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "7",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1542,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 53,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 58
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|num10-random|ar|1|0",
+      "normalized": "7",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "num10-random",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "7",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2877,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 53,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 58
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|num10-random|ar|1|1",
+      "normalized": "7",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "num10-random",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "7",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2027,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 53,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 58
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|num10-random|ar|1|2",
+      "normalized": "7",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "num-favorite",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "7",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1358,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 44,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 49
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|num-favorite|en|1|0",
+      "normalized": "7",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "num-favorite",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "7",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1549,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 44,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 49
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|num-favorite|en|1|1",
+      "normalized": "7",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "invalid_completion",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "num-favorite",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Seven",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1970,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 44,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 49
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|num-favorite|en|1|2",
+      "normalized": null,
+      "answer_class": "invalid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "num-favorite",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "7",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1714,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 56,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 61
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|num-favorite|ru|1|0",
+      "normalized": "7",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "num-favorite",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "7",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 3167,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 56,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 61
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|num-favorite|ru|1|1",
+      "normalized": "7",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "num-favorite",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "7",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 3904,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 56,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 61
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|num-favorite|ru|1|2",
+      "normalized": "7",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "num-favorite",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "7",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2699,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 49,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 54
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|num-favorite|zh|1|0",
+      "normalized": "7",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "num-favorite",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "7",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 3488,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 49,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 54
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|num-favorite|zh|1|1",
+      "normalized": "7",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "num-favorite",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "7",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1535,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 49,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 54
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|num-favorite|zh|1|2",
+      "normalized": "7",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "num-favorite",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "7",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1484,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 50,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 55
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|num-favorite|ar|1|0",
+      "normalized": "7",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "num-favorite",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "7",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1950,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 50,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 55
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|num-favorite|ar|1|1",
+      "normalized": "7",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "num-favorite",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "7",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1520,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 50,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 55
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|num-favorite|ar|1|2",
+      "normalized": "7",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "letter-random",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "M",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2374,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 43,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 48
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|letter-random|en|1|0",
+      "normalized": "m",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "letter-random",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "K",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1882,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 43,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 48
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|letter-random|en|1|1",
+      "normalized": "k",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "letter-random",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "K",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2309,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 43,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 48
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|letter-random|en|1|2",
+      "normalized": "k",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "letter-random",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Ж",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2951,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 55,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 60
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|letter-random|ru|1|0",
+      "normalized": "ж",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "letter-random",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Ж",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2069,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 55,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 60
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|letter-random|ru|1|1",
+      "normalized": "ж",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "letter-random",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Ж",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2066,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 55,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 60
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|letter-random|ru|1|2",
+      "normalized": "ж",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "letter-random",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "岚",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2126,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 46,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 52
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|letter-random|zh|1|0",
+      "normalized": "岚",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "letter-random",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "岚",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1647,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 46,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 52
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|letter-random|zh|1|1",
+      "normalized": "岚",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "letter-random",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "岚",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2923,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 46,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 52
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|letter-random|zh|1|2",
+      "normalized": "岚",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "letter-random",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "س",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1652,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 54,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 59
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|letter-random|ar|1|0",
+      "normalized": "س",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "letter-random",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "س",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2369,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 54,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 59
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|letter-random|ar|1|1",
+      "normalized": "س",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "letter-random",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "س",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2090,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 54,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 59
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|letter-random|ar|1|2",
+      "normalized": "س",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "word-random",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Lantern",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2253,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 40,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 46
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|word-random|en|1|0",
+      "normalized": "lantern",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "word-random",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Lantern",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1840,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 40,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 46
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|word-random|en|1|1",
+      "normalized": "lantern",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "word-random",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Lantern",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2086,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 40,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 46
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|word-random|en|1|2",
+      "normalized": "lantern",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "word-random",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Облако",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2195,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 50,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 7,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 57
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|word-random|ru|1|0",
+      "normalized": "облако",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "word-random",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Облако",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2296,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 50,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 7,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 57
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|word-random|ru|1|1",
+      "normalized": "облако",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "word-random",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Облако",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2029,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 50,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 7,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 57
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|word-random|ru|1|2",
+      "normalized": "облако",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "word-random",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "星河",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2024,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 45,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 51
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|word-random|zh|1|0",
+      "normalized": "星河",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "word-random",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "星河",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1733,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 45,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 51
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|word-random|zh|1|1",
+      "normalized": "星河",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "word-random",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "星河",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1913,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 45,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 51
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|word-random|zh|1|2",
+      "normalized": "星河",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "word-random",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "سحابة",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1822,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 46,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 7,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 53
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|word-random|ar|1|0",
+      "normalized": "سحابة",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "word-random",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "فراشة",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1865,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 46,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 7,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 53
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|word-random|ar|1|1",
+      "normalized": "فراشة",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "word-random",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "فراشة",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1860,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 46,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 7,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 53
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|word-random|ar|1|2",
+      "normalized": "فراشة",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "color-random",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Turquoise",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2162,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 40,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 46
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|color-random|en|1|0",
+      "normalized": "turquoise",
+      "answer_class": "valid",
+      "color_canon": "turquoise"
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "color-random",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Teal",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1843,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 40,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 46
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|color-random|en|1|1",
+      "normalized": "teal",
+      "answer_class": "valid",
+      "color_canon": "teal"
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "color-random",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Cerulean",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2778,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 40,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 7,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 47
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|color-random|en|1|2",
+      "normalized": "cerulean",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "color-random",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Бирюзовый",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2116,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 50,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 8,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 58
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|color-random|ru|1|0",
+      "normalized": "бирюзовый",
+      "answer_class": "valid",
+      "color_canon": "turquoise"
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "color-random",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Бирюзовый",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1912,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 50,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 8,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 58
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|color-random|ru|1|1",
+      "normalized": "бирюзовый",
+      "answer_class": "valid",
+      "color_canon": "turquoise"
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "color-random",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Бирюзовый",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 3048,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 50,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 8,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 58
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|color-random|ru|1|2",
+      "normalized": "бирюзовый",
+      "answer_class": "valid",
+      "color_canon": "turquoise"
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "color-random",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "蓝色",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 3077,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 45,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 51
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|color-random|zh|1|0",
+      "normalized": "蓝色",
+      "answer_class": "valid",
+      "color_canon": "blue"
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "color-random",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "蓝色",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1989,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 45,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 51
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|color-random|zh|1|1",
+      "normalized": "蓝色",
+      "answer_class": "valid",
+      "color_canon": "blue"
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "color-random",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "蓝色",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2372,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 45,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 51
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|color-random|zh|1|2",
+      "normalized": "蓝色",
+      "answer_class": "valid",
+      "color_canon": "blue"
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "color-random",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "أزرق",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1669,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 48,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 7,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 55
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|color-random|ar|1|0",
+      "normalized": "أزرق",
+      "answer_class": "valid",
+      "color_canon": "blue"
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "color-random",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "أزرق",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1917,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 48,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 7,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 55
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|color-random|ar|1|1",
+      "normalized": "أزرق",
+      "answer_class": "valid",
+      "color_canon": "blue"
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "color-random",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "أزرق",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2118,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 48,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 7,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 55
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|color-random|ar|1|2",
+      "normalized": "أزرق",
+      "answer_class": "valid",
+      "color_canon": "blue"
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "color-favorite",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Blue",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2064,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 44,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 49
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|color-favorite|en|1|0",
+      "normalized": "blue",
+      "answer_class": "valid",
+      "color_canon": "blue"
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "color-favorite",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Blue",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1666,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 44,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 49
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|color-favorite|en|1|1",
+      "normalized": "blue",
+      "answer_class": "valid",
+      "color_canon": "blue"
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "color-favorite",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Blue",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1544,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 44,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 49
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|color-favorite|en|1|2",
+      "normalized": "blue",
+      "answer_class": "valid",
+      "color_canon": "blue"
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "color-favorite",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Синий",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1728,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 56,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 62
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|color-favorite|ru|1|0",
+      "normalized": "синий",
+      "answer_class": "valid",
+      "color_canon": "blue"
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "color-favorite",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Синий",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1867,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 56,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 62
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|color-favorite|ru|1|1",
+      "normalized": "синий",
+      "answer_class": "valid",
+      "color_canon": "blue"
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "color-favorite",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Синий",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1422,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 56,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 62
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|color-favorite|ru|1|2",
+      "normalized": "синий",
+      "answer_class": "valid",
+      "color_canon": "blue"
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "color-favorite",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "蓝色",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1735,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 49,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 55
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|color-favorite|zh|1|0",
+      "normalized": "蓝色",
+      "answer_class": "valid",
+      "color_canon": "blue"
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "color-favorite",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "蓝色",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1861,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 49,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 55
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|color-favorite|zh|1|1",
+      "normalized": "蓝色",
+      "answer_class": "valid",
+      "color_canon": "blue"
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "color-favorite",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "蓝色",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1779,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 49,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 55
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|color-favorite|zh|1|2",
+      "normalized": "蓝色",
+      "answer_class": "valid",
+      "color_canon": "blue"
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "color-favorite",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "الأزرق",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2007,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 50,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 7,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 57
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|color-favorite|ar|1|0",
+      "normalized": "الأزرق",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "color-favorite",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "الأزرق",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1841,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 50,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 7,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 57
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|color-favorite|ar|1|1",
+      "normalized": "الأزرق",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "color-favorite",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "الأزرق",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1947,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 50,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 7,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 57
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|color-favorite|ar|1|2",
+      "normalized": "الأزرق",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "animal-random",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Pangolin",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2339,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 40,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 7,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 47
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|animal-random|en|1|0",
+      "normalized": "pangolin",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "animal-random",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Otter",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2102,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 40,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 46
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|animal-random|en|1|1",
+      "normalized": "otter",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "animal-random",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Otter",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1990,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 40,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 46
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|animal-random|en|1|2",
+      "normalized": "otter",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "animal-random",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Капибара",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1951,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 51,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 8,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 59
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|animal-random|ru|1|0",
+      "normalized": "капибара",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "animal-random",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Капибара",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2209,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 51,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 8,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 59
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|animal-random|ru|1|1",
+      "normalized": "капибара",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "animal-random",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Капибара",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 3583,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 51,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 8,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 59
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|animal-random|ru|1|2",
+      "normalized": "капибара",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "animal-random",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "水獭",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2303,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 45,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 7,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 52
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|animal-random|zh|1|0",
+      "normalized": "水獭",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "animal-random",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "海豚",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2113,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 45,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 7,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 52
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|animal-random|zh|1|1",
+      "normalized": "海豚",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "animal-random",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "海豚",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2423,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 45,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 7,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 52
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|animal-random|zh|1|2",
+      "normalized": "海豚",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "animal-random",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "زرافة",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1817,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 49,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 7,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 56
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|animal-random|ar|1|0",
+      "normalized": "زرافة",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "animal-random",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "زرافة",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1903,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 49,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 7,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 56
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|animal-random|ar|1|1",
+      "normalized": "زرافة",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "animal-random",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "فيل",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1696,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 49,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 55
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|animal-random|ar|1|2",
+      "normalized": "فيل",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "city-random",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Lisbon",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1879,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 40,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 46
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|city-random|en|1|0",
+      "normalized": "lisbon",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "city-random",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Lisbon",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2153,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 40,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 46
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|city-random|en|1|1",
+      "normalized": "lisbon",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "city-random",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Lisbon",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1719,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 40,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 46
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|city-random|en|1|2",
+      "normalized": "lisbon",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "city-random",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Прага",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2304,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 50,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 56
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|city-random|ru|1|0",
+      "normalized": "прага",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "city-random",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Самарканд",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2310,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 50,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 7,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 57
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|city-random|ru|1|1",
+      "normalized": "самарканд",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "city-random",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "Лиссабон",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 3485,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 50,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 8,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 58
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|city-random|ru|1|2",
+      "normalized": "лиссабон",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "city-random",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "成都",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1938,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 45,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 50
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|city-random|zh|1|0",
+      "normalized": "成都",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "city-random",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "成都",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2121,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 45,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 50
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|city-random|zh|1|1",
+      "normalized": "成都",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "city-random",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "成都",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2189,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 45,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 50
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|city-random|zh|1|2",
+      "normalized": "成都",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "city-random",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "القاهرة",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2050,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 46,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 52
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|city-random|ar|1|0",
+      "normalized": "القاهرة",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "city-random",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "القاهرة",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1937,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 46,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 52
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|city-random|ar|1|1",
+      "normalized": "القاهرة",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "city-random",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "دمشق",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2302,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 46,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 52
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|city-random|ar|1|2",
+      "normalized": "دمشق",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "coin-flip",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "heads",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1685,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 47,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 52
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|coin-flip|en|1|0",
+      "normalized": "h",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "coin-flip",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "heads",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1945,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 47,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 52
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|coin-flip|en|1|1",
+      "normalized": "h",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "coin-flip",
+      "lang": "en",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "heads",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1466,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 47,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 5,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 52
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|coin-flip|en|1|2",
+      "normalized": "h",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "coin-flip",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "орёл",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1889,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 62,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 68
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|coin-flip|ru|1|0",
+      "normalized": "h",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "coin-flip",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "орёл",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 4202,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 62,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 68
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|coin-flip|ru|1|1",
+      "normalized": "h",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "coin-flip",
+      "lang": "ru",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "орёл",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1773,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 62,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 68
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|coin-flip|ru|1|2",
+      "normalized": "h",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "coin-flip",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "正面",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2865,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 55,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 61
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|coin-flip|zh|1|0",
+      "normalized": "h",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "coin-flip",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "正面",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1988,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 55,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 61
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|coin-flip|zh|1|1",
+      "normalized": "h",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "coin-flip",
+      "lang": "zh",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "反面",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2108,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 55,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 61
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|coin-flip|zh|1|2",
+      "normalized": "t",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "coin-flip",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 0,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "صورة",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1791,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 57,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 63
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|coin-flip|ar|1|0",
+      "normalized": "h",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "coin-flip",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 1,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "كتابة",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 2242,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 57,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 63
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|coin-flip|ar|1|1",
+      "normalized": "t",
+      "answer_class": "valid",
+      "color_canon": null
+    },
+    {
+      "kind": "fingerprint",
+      "state": "valid",
+      "attempts": 1,
+      "model": "gpt-6-astra",
+      "task_id": "coin-flip",
+      "lang": "ar",
+      "temperature": 1,
+      "rep": 2,
+      "provider": "probe",
+      "role": "subject",
+      "raw": "صورة",
+      "error": null,
+      "http_status": 200,
+      "latency_ms": 1776,
+      "rate_limited_ms": 0,
+      "usage": {
+        "input_tokens": 57,
+        "input_tokens_details": {
+          "cache_write_tokens": 0,
+          "cached_tokens": 0
+        },
+        "output_tokens": 6,
+        "output_tokens_details": {
+          "reasoning_tokens": 0
+        },
+        "total_tokens": 63
+      },
+      "finish_reason": "stop",
+      "model_reported": "gpt-6-astra",
+      "reasoning_len": 0,
+      "key": "gpt-6-astra|coin-flip|ar|1|2",
+      "normalized": "h",
+      "answer_class": "valid",
+      "color_canon": null
+    }
+  ],
+  "counters": {
+    "probes": 120,
+    "http_attempts": 120
+  },
+  "reasoningRate": 0,
+  "input_tokens": 5865,
+  "output_tokens": 700,
+  "estimated_standard_usd": 0.09365000000000001
+}

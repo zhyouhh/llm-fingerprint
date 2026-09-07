@@ -267,6 +267,15 @@ node scripts/quick-check.js --endpoint <id> [--effort high] [--n 36]
 证明 `low` 与 `none` 分布相同。补齐低档地图需要同参数的对照与校准，当前可比库仍为 10 型号。
 证据存于 `reference/checks/gpt-6-astra.json`；`loadReferenceChecks()` 供 CLI 与网页展示
 覆盖缺口。检查记录不参与 `loadAllReferences()`、距离计算、指认或可检测型号列表。
+同日用官方 API 对 Sol／Luna／Terra 各发一次原始 `none + 16 token` 探针，全部 HTTP 200，
+响应明确回显 `effort:'none'` 且报告推理 token 为 0。旧 Sol 参照与当时采样代码也均使用 `none`；
+记录见 `reference/checks/evidence/2026-09-07-existing-none.json`。因此不能把 Astra 的拒绝
+推广为「5.6 系也不支持 none」。
+随后把 Astra 的 `low + 16 token` 小测扩到全部 40 格 × 3 次：120/120 有回答，119/120 有效，
+无推理 token；唯一无效是 `num-favorite|en` 回答 `Seven`，按既有数字归一化规则丢弃。
+这轮 5,865 input / 700 output，估算 $0.09365；与前四次诊断合计 Astra $0.09649。
+证据 `reference/checks/evidence/2026-09-07-astra-low-pilot.json`。每格 3 次尚低于参照下限，
+因此仅证明该口径有采样可行性，未进正式指纹或距离矩阵，也未据此认定 low 与 none 可混比。
 
 | 来源 | 内容 | 何时用 | 保质期 |
 |---|---|---|---|
