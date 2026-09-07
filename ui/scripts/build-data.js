@@ -21,7 +21,7 @@ import { readdirSync, readFileSync, writeFileSync, mkdirSync, existsSync } from 
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { PROTOCOL_IDS, isDatedSnapshot } from '../../src/lib/reference-store.js';
+import { PROTOCOL_IDS, isDatedSnapshot, loadReferenceChecks } from '../../src/lib/reference-store.js';
 import { selectCells, calibrateL1Thresholds } from '../../src/probe/cells.js';
 import { noiseFloor, validAnswersByCell } from '../../src/stats/noise.js';
 import { modelMatrix } from '../../src/layers/model-matrix.js';
@@ -198,6 +198,7 @@ for (const protocol of PROTOCOL_IDS) {
   bundle[protocol] = leans;
   matrices[protocol] = {
     ...mLean,
+    coverage_checks: loadReferenceChecks(protocol).filter((check) => !mLean.models.includes(check.model)),
     collected: leans.map((r) => r.collected_utc),
     reps: leans.map((r) => r.reps),
     cell_counts: leans.map((r) => Object.keys(r.fingerprint).length),

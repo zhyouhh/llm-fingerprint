@@ -11,7 +11,7 @@ import { readdirSync, existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { parseArgs, runMain } from '../src/lib/cli.js';
 import { modelMatrix, classifyPair } from '../src/layers/model-matrix.js';
-import { referencePath, DEFAULT_REFERENCE_ROOT, PROTOCOL_IDS } from '../src/lib/reference-store.js';
+import { referencePath, loadReferenceChecks, DEFAULT_REFERENCE_ROOT, PROTOCOL_IDS } from '../src/lib/reference-store.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const args = parseArgs();
@@ -52,6 +52,7 @@ await runMain(async () => {
     return { model: m, fingerprint: j.fingerprint, samples: j.samples, reps: j.reps ?? 30, collected: j.collected_utc };
   });
   const m = modelMatrix(refs);
+  const coverageChecks = loadReferenceChecks(protocol).filter((check) => !models.includes(check.model));
   const { matrix, floors, pairFloors, cells } = m;
 
   const w = Math.max(...models.map((m) => m.length)) + 1;
@@ -93,6 +94,14 @@ await runMain(async () => {
     console.log('\n✅ 没有任何一对落在噪声地板以内 —— 这些模型两两可分。');
   }
 
+  if (coverageChecks.length) {
+    console.log('\n已检查、尚无可比指纹的型号（不计入距离矩阵）:');
+    for (const check of coverageChecks) {
+      console.log(`  ${check.model} (${check.checked_utc.slice(0, 10)}): ${check.summary}`);
+      console.log(`    ${check.detail}`);
+    }
+  }
+
   if (args.json) {
     const out = typeof args.json === 'string' ? args.json : 'var/model-matrix.json';
     writeFileSync(path.resolve(ROOT, out), `${JSON.stringify({
@@ -103,6 +112,7 @@ await runMain(async () => {
       // lesson as `makeL2Result` dropping `reason`: a builder that enumerates what it keeps
       // silently discards whatever it has not been told about yet.
       ...m,
+      coverage_checks: coverageChecks,
       collected: refs.map((r) => r.collected), pairs,
     }, null, 2)}\n`);
     console.log(`\n  saved ${out}`);

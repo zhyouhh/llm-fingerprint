@@ -194,6 +194,9 @@ npm --prefix ui run deploy   # build + wrangler deploy
 
 ## 能力声明（必须显示在页面上，不是脚注）
 
+- 型号地图同步展示 `reference/checks/` 的兼容性实测记录（构建时写入 `coverage_checks`），
+  2026-09-07 起包括 Astra：API 可调用，但不接受现有 `none` 口径，尚无可比指纹。
+  这些记录不进热力图、参照库或检测候选；将来同口径参照就绪后自动隐藏该缺口提示。
 - 参照库目前只有 **OpenAI / Codex 系 10 个型号**（`responses` 线）。测 Claude 或其他家
   只能跑 L0，L1/L2 无参照可比。
 - **一次绿灯 ≠ 该端点干净**。轮换是粘性的，单次 L2 等于抽一次签。UI 要主动引导重复测量

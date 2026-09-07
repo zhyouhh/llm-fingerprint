@@ -1,0 +1,219 @@
+{
+  "model": "gpt-6-astra",
+  "checked_utc": "2026-09-07T10:53:53.785Z",
+  "source_label": "official",
+  "documentation_url": "https://developers.openai.com/api/docs/models/gpt-6-astra",
+  "model_access": {
+    "status": 200,
+    "model": "gpt-6-astra",
+    "owner": "system",
+    "error": null
+  },
+  "fingerprint_protocol": "responses",
+  "fingerprint_params": {
+    "max_output_tokens": 16,
+    "reasoning": {
+      "effort": "none"
+    },
+    "store": false
+  },
+  "cell": "num100-random|en",
+  "observed": {
+    "raw": "",
+    "error": {
+      "status": 400,
+      "code": "unsupported_value",
+      "message": "Unsupported value: 'none' is not supported with the 'gpt-6-astra' model. Supported values are: 'low', 'medium', 'high', 'xhigh', and 'max'."
+    },
+    "http_status": 400,
+    "latency_ms": 1131,
+    "attempts": 1,
+    "rate_limited_ms": 0,
+    "usage": null,
+    "finish_reason": null,
+    "model_reported": null,
+    "reasoning_len": 0,
+    "reasoning_echo": null
+  },
+  "diagnostics": [
+    {
+      "checked_utc": "2026-09-07T10:54:39.596Z",
+      "cell": "num100-random|en",
+      "params": {
+        "reasoning": {
+          "effort": "low"
+        },
+        "max_output_tokens": 16,
+        "store": false
+      },
+      "observed": {
+        "raw": "47",
+        "error": null,
+        "http_status": 200,
+        "latency_ms": 3689,
+        "attempts": 1,
+        "rate_limited_ms": 0,
+        "usage": {
+          "input_tokens": 46,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0
+          },
+          "output_tokens": 5,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 51
+        },
+        "finish_reason": "stop",
+        "model_reported": "gpt-6-astra",
+        "reasoning_len": 0,
+        "reasoning_echo": {
+          "context": "all_turns",
+          "effort": "low",
+          "mode": "standard",
+          "summary": null
+        }
+      }
+    },
+    {
+      "checked_utc": "2026-09-07T10:54:42.290Z",
+      "cell": "num100-random|en",
+      "params": {
+        "reasoning": {
+          "effort": "low"
+        },
+        "max_output_tokens": 16,
+        "store": false
+      },
+      "observed": {
+        "raw": "47",
+        "error": null,
+        "http_status": 200,
+        "latency_ms": 2693,
+        "attempts": 1,
+        "rate_limited_ms": 0,
+        "usage": {
+          "input_tokens": 46,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0
+          },
+          "output_tokens": 5,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 51
+        },
+        "finish_reason": "stop",
+        "model_reported": "gpt-6-astra",
+        "reasoning_len": 0,
+        "reasoning_echo": {
+          "context": "all_turns",
+          "effort": "low",
+          "mode": "standard",
+          "summary": null
+        }
+      }
+    },
+    {
+      "checked_utc": "2026-09-07T10:54:43.730Z",
+      "cell": "num100-random|en",
+      "params": {
+        "reasoning": {
+          "effort": "low"
+        },
+        "max_output_tokens": 16,
+        "store": false
+      },
+      "observed": {
+        "raw": "47",
+        "error": null,
+        "http_status": 200,
+        "latency_ms": 1440,
+        "attempts": 1,
+        "rate_limited_ms": 0,
+        "usage": {
+          "input_tokens": 46,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0
+          },
+          "output_tokens": 5,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 51
+        },
+        "finish_reason": "stop",
+        "model_reported": "gpt-6-astra",
+        "reasoning_len": 0,
+        "reasoning_echo": {
+          "context": "all_turns",
+          "effort": "low",
+          "mode": "standard",
+          "summary": null
+        }
+      }
+    },
+    {
+      "checked_utc": "2026-09-07T10:54:45.351Z",
+      "cell": "num100-random|en",
+      "params": {
+        "reasoning": {
+          "effort": "low"
+        },
+        "max_output_tokens": 256,
+        "store": false
+      },
+      "observed": {
+        "raw": "47",
+        "error": null,
+        "http_status": 200,
+        "latency_ms": 1621,
+        "attempts": 1,
+        "rate_limited_ms": 0,
+        "usage": {
+          "input_tokens": 46,
+          "input_tokens_details": {
+            "cache_write_tokens": 0,
+            "cached_tokens": 0
+          },
+          "output_tokens": 5,
+          "output_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "total_tokens": 51
+        },
+        "finish_reason": "stop",
+        "model_reported": "gpt-6-astra",
+        "reasoning_len": 0,
+        "reasoning_echo": {
+          "context": "all_turns",
+          "effort": "low",
+          "mode": "standard",
+          "summary": null
+        }
+      }
+    }
+  ],
+  "scope": "Compatibility check only; these samples are not a reference fingerprint.",
+  "conclusion": {
+    "api_generation_available": true,
+    "current_responses_fingerprint_compatible": false,
+    "reason": "The official API rejects reasoning.effort=none. Low-effort answers are a different sampling regime, even when reported reasoning tokens are zero.",
+    "diagnostic_samples": 4,
+    "diagnostic_cell_count": 1,
+    "full_reference_collected": false
+  },
+  "cost": {
+    "input_tokens": 184,
+    "output_tokens": 20,
+    "estimated_standard_usd": 0.00284,
+    "pricing_url": "https://developers.openai.com/api/docs/models/gpt-6-astra",
+    "basis": "USD 10 / 1M input tokens; USD 50 / 1M output tokens. Successful diagnostic requests only; this is an estimate, not an account balance or invoice."
+  },
+  "status": "needs_separate_calibration",
+  "summary": "API 可调用；不支持现有地图要求的关闭推理模式，尚无可比指纹。",
+  "detail": "low 档下同一格的 3 次 16-token 试采均正常回答，报告推理 token 为 0；另一次 256-token 诊断也正常。低档指纹有望可采，但需要同口径补采对照、校准后再比较。"
+}

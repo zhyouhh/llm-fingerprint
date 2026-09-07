@@ -119,6 +119,18 @@ export function loadAllReferences(protocol, { root = DEFAULT_REFERENCE_ROOT } = 
     .map((model) => loadReference(model, protocol, { root }));
 }
 
+/** Capability checks are evidence about coverage, never candidate fingerprints. */
+export function loadReferenceChecks(protocol, { root = DEFAULT_REFERENCE_ROOT } = {}) {
+  assertKnown(protocol);
+  const dir = path.join(root, 'checks');
+  if (!existsSync(dir)) return [];
+  return readdirSync(dir)
+    .filter((file) => file.endsWith('.json'))
+    .sort()
+    .map((file) => JSON.parse(readFileSync(path.join(dir, file), 'utf8')))
+    .filter((check) => check.fingerprint_protocol === protocol);
+}
+
 /** Protocols that have a reference for EVERY model in `models`. */
 export function availableProtocols(models, opts = {}) {
   return PROTOCOL_IDS.filter((p) => models.every((m) => referenceExists(m, p, opts)));

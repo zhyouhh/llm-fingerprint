@@ -96,16 +96,21 @@ node scripts/refresh-reference.js --endpoint <正版 id> --model <m> --cells ful
   --fp-protocol responses    # 40 格；L2 的精度主要来自格子数，不是采样数
 ```
 
-已采齐 **OpenAI 官方 10 个可采型号**（`reference/responses/`，约 $1.4）。「可采」= 接受
-`reasoning:{effort:'none'}`，实测而非按名字猜：官方 126 个模型里 52 个是 LLM，其中
+**截至 2026-08-17**，已采齐当时筛出的 **OpenAI 官方 10 个可采型号**（`reference/responses/`，约 $1.4）。
+这次枚举中的「可采」指接受现有 `reasoning:{effort:'none'}` 口径。当时官方 126 个模型里，去重后 52 个是 LLM，其中
 
 - **10 个可采** —— 5.1 / 5.2 / 5.3-codex / 5.4 / 5.4-mini / 5.4-nano / 5.5 / 5.6-sol / 5.6-luna / 5.6-terra
 - ~20 个**不支持 `effort` 参数**（gpt-4o / 3.5 等非推理款）——去掉该参数就能采，但那是第三种探针口径，暂未做
-- ~16 个**不接受 `none`**（gpt-5 / o1 / o3 / 全部 `-pro`）——最低档也会把 16 token 烧在隐藏推理上，**结构上不可能**
+- ~16 个**不接受 `none`**（gpt-5 / o1 / o3 / 当时的 `-pro`）——此前实测的这些型号在最低档也会耗尽 16-token 预算，未纳入当前口径；这不意味着后续所有不接受 `none` 的型号都无法采样
 - ~6 个 `/models` 列了但 Responses 返回 404
 
 **这 10 个两两可分**：45 对里最近的一对（`gpt-5.3-codex ↔ gpt-5.4` = 0.143）仍是噪声地板的
 4.6 倍。跑 `node scripts/model-matrix.js` 看完整地图。
+
+**2026-09-07 补测 GPT-6 Astra**：官方 API 可调用，但明确拒绝现有指纹口径的 `effort:'none'`。
+`low + 16 token` 单格试采 3/3 有回答、报告推理 token 为 0，说明有希望采集低档指纹；
+尚需同口径的对照与校准，不能与已有的关闭推理指纹直接混比。地图列出这项覆盖状态，
+可比型号仍为 10 个。四次生成估算共 $0.00284；[原始实测记录](./reference/checks/gpt-6-astra.json)。
 
 ⚠️ **指纹层有两条协议，参照与待测必须一致**（代码会拦）。默认 `chat`（论文口径）；
 要拿 **OpenAI 官方 API** 当参照就得加 `--fp-protocol responses`——官方不接受 chat 口径

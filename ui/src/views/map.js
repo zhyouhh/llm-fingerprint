@@ -41,6 +41,13 @@ export async function view() {
       '官方 API 上能采到指纹的 ', h('strong', String(m.models.length)), ' 个现代型号，两两之间的距离。',
       '判定一个中转「不是 sol」之前，得先知道 sol 和它的邻居本来隔多远——这张表就是那个尺度。'),
 
+    ...(m.coverage_checks ?? []).map((check) => h('div.note', { style: { marginTop: 'var(--gap-3)' } },
+      h('div.note-title', check.model, ' · 尚无可比指纹'),
+      h('p', check.summary),
+      h('p', check.detail),
+      h('p.faint', `官方 API 实测 ${check.checked_utc.slice(0, 10)} · `,
+        h('a', { href: check.documentation_url, target: '_blank', rel: 'noopener' }, '官方模型规格')))),
+
     h('div.grid-3', { style: { marginTop: 'var(--gap-4)' } },
       h('div.card', h('div.stat',
         h('div.stat-label', '最难分的一对'),

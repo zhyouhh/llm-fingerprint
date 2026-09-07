@@ -259,6 +259,15 @@ node scripts/quick-check.js --endpoint <id> [--effort high] [--n 36]
 
 ## 参考库与自建参照
 
+**2026-09-07：GPT-6 Astra 已做兼容性实测，尚未建可比参照。** 官方 API 的模型读取与
+`low` 生成均成功；现有 `responses` 口径的 `effort:'none'` 返回 400 `unsupported_value`。
+`low + 16 token` 在 `num100-random|en` 单格 3/3 正常回答、报告推理 token 为 0；另一次
+256-token 诊断也成功，四次生成估算 $0.00284。这说明「不收 none 就必然烧完 16 token」
+不是普遍规律；下方历史存档中的结构性推断不能直接推广到 Astra。但零推理 token 也不能
+证明 `low` 与 `none` 分布相同。补齐低档地图需要同参数的对照与校准，当前可比库仍为 10 型号。
+证据存于 `reference/checks/gpt-6-astra.json`；`loadReferenceChecks()` 供 CLI 与网页展示
+覆盖缺口。检查记录不参与 `loadAllReferences()`、距离计算、指认或可检测型号列表。
+
 | 来源 | 内容 | 何时用 | 保质期 |
 |---|---|---|---|
 | `data/upstream/` 论文库 | 176 模型 × 40 格，2026-07-06 快照 | 待验模型在库里时可直接排名 | 随模型更新过期 |
