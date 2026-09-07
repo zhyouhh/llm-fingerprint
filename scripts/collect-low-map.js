@@ -177,7 +177,9 @@ async function main() {
         phase: job.phase, sample_id: job.id, collected_utc: new Date().toISOString(), reasoning_echo: response.reasoning_echo };
     };
     let lastProgress = 0;
-    const run = (jobs) => collectBudgeted(jobs, { ledger, collect, concurrency: 6, cancelled: () => cancelled,
+    // Interleaved across models: this is at most a few in-flight calls per model.
+    // Scheduling concurrency does not change samples or the shared reservation cap.
+    const run = (jobs) => collectBudgeted(jobs, { ledger, collect, concurrency: 18, cancelled: () => cancelled,
       onProgress: (budget, job, sample) => {
         assertProvenance([sample]);
         if (budget.completed_requests - lastProgress >= 200) {
