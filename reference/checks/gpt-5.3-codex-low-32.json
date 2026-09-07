@@ -1,0 +1,22 @@
+{
+  "model": "gpt-5.3-codex",
+  "checked_utc": "2026-09-07T13:52:29.872Z",
+  "source_label": "official",
+  "documentation_url": "https://developers.openai.com/api/docs/models/gpt-5.3-codex",
+  "fingerprint_protocol": "responses-low-32",
+  "fingerprint_params": {
+    "max_output_tokens": 32,
+    "reasoning": { "effort": "low" },
+    "store": false
+  },
+  "status": "preflight_failed",
+  "scope": "Collection feasibility only; not a reference fingerprint or identity candidate.",
+  "evidence_file": "reference/checks/evidence/2026-09-07-low-32-expansion-preflight.json",
+  "planned_samples": 120,
+  "valid_samples": 44,
+  "empty_samples": 76,
+  "transport_errors": 0,
+  "valid_gate": 0.8,
+  "summary": "low / 32 预检有效率 36.67%，未达到正式参照的 80% 门槛。",
+  "detail": "官方 API 在全部 40 格各采 3 次，共 120 次；44 次有效、76 次空回答，无接口错误。未采正式 low / 32 参照及独立复测；原 none 参照仍保留。"
+}

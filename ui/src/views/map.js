@@ -20,17 +20,7 @@ export async function view() {
   const low = matrices['responses-low-32'];
   const refs = await referencesFor(PROTOCOL);
 
-  const pairs = [];
-  for (let i = 0; i < m.models.length; i += 1) {
-    for (let j = i + 1; j < m.models.length; j += 1) {
-      pairs.push({
-        a: m.models[i], b: m.models[j], d: m.matrix[i][j],
-        bar: m.pairFloors?.[i]?.[j] ?? NaN,
-        klass: classifyPair(m.matrix[i][j], m.pairFloors?.[i]?.[j] ?? NaN),
-      });
-    }
-  }
-  pairs.sort((x, y) => (x.d / x.bar) - (y.d / y.bar));
+  const pairs = mapPairs(m);
   const closest = pairs[0];
   const unresolvable = pairs.filter((p) => p.klass === 'indistinguishable');
 
@@ -101,40 +91,54 @@ function lowMap(m) {
   const checks = validation?.checks ?? [];
   const matched = checks.filter((c) => c.collected_samples === c.planned_samples &&
     c.identification?.model === c.model && !c.identification.withheld).length;
-  const distance = m.matrix[0][1];
-  const floor = m.pairFloors[0][1];
+  const closest = mapPairs(m)[0];
   const complete = validation?.validation_complete === true;
   const total = checks.reduce((n, c) => n + c.collected_samples, 0);
+  const omitted = (validation?.coverage ?? []).filter((c) => c.status !== 'validated');
   return h('section.section', { id: 'astra-low' },
     h('div.section-head',
       h('div.eyebrow', '新增 · Responses / low'),
-      h('h2.section-title', 'Astra 与 Sol · 独立低档地图'),
-      h('p.muted.prose', 'Astra 不接受 none；两边都使用 low 档、最多 32 个输出 token。',
-        '以下比较只覆盖 Astra 和 Sol，不能与下方 none 地图直接拼接，也不能排除库外型号。')),
+      h('h2.section-title', `${m.models.length} 型号 · 独立低档地图`),
+      h('p.muted.prose', 'Astra 不接受 none；本图统一使用 low 档、最多 32 个输出 token（含隐藏推理）。',
+        `以下比较覆盖图中的 ${m.models.length} 个型号，不能与下方 none 地图直接拼接，也不能排除库外型号。`)),
     h('div.grid-3',
       h('div.card', h('div.stat',
-        h('div.stat-label', '两型号相隔'),
-        h('div.stat-value', `${fmt(distance / floor, 1)}×`),
-        h('div.stat-note', '该对共有格子的噪声地板'),
-        h('div.stat-note.faint', `JSD ${fmt(distance)} ÷ 地板 ${fmt(floor)}`))),
+        h('div.stat-label', '最难分的一对'),
+        h('div.stat-value', closest ? `${fmt(closest.d / closest.bar, 1)}×` : '—'),
+        h('div.stat-note', closest ? `${short(closest.a)} ↔ ${short(closest.b)}` : '暂无可比型号对'),
+        h('div.stat-note.faint', closest ? `JSD ${fmt(closest.d)} ÷ 该对地板 ${fmt(closest.bar)}` : ''))),
       h('div.card', h('div.stat',
         h('div.stat-label', '参照采样'),
         h('div.stat-value', `${m.sample_counts?.reduce((n, x) => n + x, 0) ?? '—'} 次`),
-        ...m.models.map((model, i) => h('div.stat-note',
-          `${short(model)}：每格 ${m.reps[i]} 次，有效 ${fmt(m.valid_rates[i] * 100, 2)}%`)))),
+        h('div.stat-note', `每型号 40 格 × ${m.reps[0]} 次`),
+        h('div.stat-note.faint', `有效率 ${fmt(Math.min(...m.valid_rates) * 100, 2)}%–${fmt(Math.max(...m.valid_rates) * 100, 2)}%`))),
       h('div.card', h('div.stat',
         h('div.stat-label', '另一批样本独立复测'),
         h('div.stat-value', complete ? `${matched}/${checks.length} 认回` : '尚未完成'),
         h('div.stat-note', `已采 ${total} 次，未复用参照样本`),
-        h('div.stat-note.faint', '仅在这两个候选中检验')))),
-    h('div', { style: { marginTop: 'var(--gap-3)' } }, heatmap(m, { compact: true })),
+        h('div.stat-note.faint', `全部 ${m.models.length} 个候选共同参与判定`)))),
+    h('div', { style: { marginTop: 'var(--gap-3)' } }, heatmap(m, { compact: m.models.length <= 3 })),
+    omitted.length ? h('div.note', { style: { marginTop: 'var(--gap-3)' } },
+      h('div.note-title', `${omitted.length} 个型号未达到采样要求`),
+      ...omitted.map((c) => h('p', `${short(c.model)}：预检 ${c.valid}/${c.planned} 有效`,
+        c.reference_valid_rate == null ? '，未进入本图。' : `，正式参照有效率 ${fmt(c.reference_valid_rate * 100, 2)}%，未进入本图。`))) : null,
     validation ? h('div.note', { style: { marginTop: 'var(--gap-3)' } },
       h('div.note-title', `官方 API 独立复测 · ${validation.checked_utc.slice(0, 10)}`),
       ...checks.map((c) => h('p',
         `${short(c.model)}：${c.collected_samples}/${c.planned_samples} 次，有效 ${fmt(c.valid_rate * 100, 2)}%；`,
         c.identification?.model ? `判为 ${short(c.identification.model)}。` : '当前证据不足以指认。')),
-      h('p.faint', '这是同日两批采样的结果；跨日期稳定性与其他低档型号尚未验证。',
+      h('p.faint', '这是所列候选中的独立复测结果；扩库后已有复测也在完整候选库中重新计算。跨日期稳定性尚未验证。',
         '网页的实时检测仍使用下方 none 库。')) : null);
+}
+
+function mapPairs(m) {
+  const pairs = [];
+  for (let i = 0; i < m.models.length; i += 1) for (let j = i + 1; j < m.models.length; j += 1) {
+    const d = m.matrix[i][j];
+    const bar = m.pairFloors?.[i]?.[j] ?? NaN;
+    pairs.push({ a: m.models[i], b: m.models[j], d, bar, klass: classifyPair(d, bar) });
+  }
+  return pairs.sort((x, y) => (x.d / x.bar) - (y.d / y.bar));
 }
 
 /**

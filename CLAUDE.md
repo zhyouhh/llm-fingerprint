@@ -264,7 +264,7 @@ node scripts/quick-check.js --endpoint <id> [--effort high] [--n 36]
 `low + 16 token` 在 `num100-random|en` 单格 3/3 正常回答、报告推理 token 为 0；另一次
 256-token 诊断也成功，四次生成估算 $0.00284。这说明「不收 none 就必然烧完 16 token」
 不是普遍规律；下方历史存档中的结构性推断不能直接推广到 Astra。但零推理 token 也不能
-证明 `low` 与 `none` 分布相同。none 库仍为 10 型号；新的低档库单独比较 Astra 与 Sol。
+证明 `low` 与 `none` 分布相同。none 库仍为 10 型号；低档库已从 Astra/Sol 扩至 10 型号，见下方扩库记录。
 证据存于 `reference/checks/gpt-6-astra.json`；`loadReferenceChecks()` 供 CLI 与网页展示
 覆盖缺口。检查记录不参与 `loadAllReferences()`、距离计算、指认或可检测型号列表。
 同日用官方 API 对 Sol／Luna／Terra 各发一次原始 `none + 16 token` 探针，全部 HTTP 200，
@@ -281,22 +281,37 @@ node scripts/quick-check.js --endpoint <id> [--effort high] [--n 36]
 81/120 有效（67.5%）、38 空回答、62 次含推理，触发 80% 门槛停止，估算 $0.044448。
 两边统一 low / 32 后预检为 Astra 40/40、Sol 39/40，改用每模型 40 格 × 20 次参照，
 有效率 99.13% / 98.00%；另采每模型 40 格 × 15 次独立复测，不复用任何参照样本。
-`responses-low-32` 按独立目录与协议加载；网页新地图只覆盖两型号，不与原 none 库混算。
+`responses-low-32` 按独立目录与协议加载；这一初始阶段仅比较两型号，不与原 none 库混算。
 Sol 一格有效参照仅 6 次，被既有 `REFERENCE_MIN_N` 门槛剔除，两型号在 39 个共同格上比较。
 独立复测全部完成：Astra 594/600 有效（99.00%）、Sol 589/600（98.17%），均认回原型号；
 分离度 90% 下界分别 3.63 / 2.44，排名稳定度均 1.0。两参照 JSD 0.21141，pair floor
 0.03377，相隔约 6.26 倍；不代表跨日期、库外型号或误报率已经验证。
 low / 32 的 2,800 次生成估算 $1.756206，无重试/传输失败；连失败预检本轮新增
-$1.800654，低于 $2 上限。`reference/responses-low-32/validation.json` 为摘要，
-完整复测样本见 `reference/checks/evidence/2026-09-07-astra-sol-low-32-validation.json`。
+$1.800654，低于 $2 上限。原两候选摘要及完整复测保留在
+`reference/checks/evidence/2026-09-07-astra-sol-low-32-validation.json`，当前 `validation.json` 已更新为扩库结果。
 
-`scripts/collect-astra-map.js --endpoint official --profile low32` 可断点续采。
+初始采集命令为 `scripts/collect-astra-map.js --endpoint official --profile low32`；扩库后会拒绝覆盖新验证。
 `src/lib/collection-budget.js` 在每次逻辑请求前预留三次最坏尝试费用，并发共享预算，
 未知用量、重试与崩溃遗留预留均保守计费；新账本扣除失败的 low / 16 费用后上限
 $1.955552，两个 profile 共用锁、先前账本 SHA 固定，合计不超过新增 $2。
 **不得删除 `var/collections/astra-sol-low*.jsonl` 来重试**；`--dry-run` 使用临时目录和合成探针，
 不取密钥、不发网络请求、不写正式参照。`validation.json` 绑定参照文件 SHA256，
 `loadReferenceValidation()` 在刷新或扩库后拒绝沿用旧复测结论。旧 pilot/诊断的 $0.09649 另计。
+
+**同日扩库完成**：用户充值 $5 后授权补剩余 9 型号，新增预算硬上限 $5.60。
+`scripts/collect-low-map.js --endpoint official` 用独立账本 `var/collections/low-32-expansion.jsonl` 续采；
+不得删除此账本重试。固定 3/格预检（计入正式 20/格参照）、15/格独立复测；原两个账本与参照 SHA 不变。
+9 型号均预检，8 个完成各 800 参照 + 600 复测。5.3-Codex 仅 44/120 有效、76 次空回答，
+未达到 80% 门槛，不进入 low / 32 候选；其覆盖记录为 `reference/checks/gpt-5.3-codex-low-32.json`。
+当前低档库 10 型号（含 Astra、不含 5.3-Codex），原 none 库 10 型号（含 5.3-Codex、不含 Astra）。
+45 对低档参照均为 distinct；最接近的 5.4 Mini/Nano 相隔 4.21874 倍该对地板。
+原 1,200 holdout 与新增 4,800 holdout 合并后针对完整 10 候选重算，10/10 认回；
+这是本次独立复测的观测，不是泛化准确率。5.4 Nano 的分离度点估计 2.329、90% 下界 1.835；
+按既有规则使用点估计 ≥2 和排名稳定度 ≥0.95（本次均 1），不把下界当命名门槛或改阈值。
+新增共 11,320 次逻辑采样、11,321 次传输尝试，无最终接口失败；一次重试的未知用量保留最坏费用。
+返回 usage 折算 $2.987753，保守记账 $2.996317；详见 `docs/experiments/2026-09-07-low-map-expansion.md`。
+当前完整验证摘要为 `reference/responses-low-32/validation.json`，独立样本在
+`reference/checks/evidence/2026-09-07-low-32-expansion-validation.json`。网页实时检测仍只用 none 库。
 
 | 来源 | 内容 | 何时用 | 保质期 |
 |---|---|---|---|
@@ -555,6 +570,7 @@ scripts/
   rejudge.js                【重判】按当前口径重算存量 L1 结果，0 请求
   refresh-reference.js      【采参照】`--cells l1|all|full`，协议/推理档位独立存放
   collect-astra-map.js      Astra/Sol 限额采样：low/16 失败后 low/32，参照与独立复测，新增合计 $2 封顶
+  collect-low-map.js        后续 9 型号 low/32 扩库：独立 $5.60 账本，复用并重判原 holdout
   probe-endpoint.js         运维：单端点采样 + 对论文 176 模型库排名
   calibrate-probes.js       在正版端点上校准推理题区分度（六档）
   quick-check.js            【reasoning 巡检主入口】查降档

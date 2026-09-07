@@ -107,19 +107,24 @@ node scripts/refresh-reference.js --endpoint <正版 id> --model <m> --cells ful
 **这 10 个两两可分**：45 对里最近的一对（`gpt-5.3-codex ↔ gpt-5.4` = 0.143）仍是噪声地板的
 4.6 倍。跑 `node scripts/model-matrix.js` 看完整地图。
 
-**2026-09-07 补测 GPT-6 Astra**：新增独立的 `responses-low-32` 地图，Astra 和 Sol
-都用 `low` 档、最多 32 个输出 token，分别采 40 格 × 20 次参照。
-两份参照有效率为 99.13% / 98.00%，39 个共同格满足样本下限。
-各模型另采 600 次独立复测，均认回各自型号；新增费用估算 **$1.800654**（含失败预检）。
-原有 10 型号 none 地图仍然独立；不能把两套距离合成一个 11 型号排名。
+**2026-09-07 低档地图扩库完成**：`responses-low-32` 现有 **10 个型号**，包含 Astra，
+统一 `low` 档、最多 32 个输出 token。每型号 800 次参照 + 600 次独立复测；
+45 对参照均可分，最接近的 5.4 Mini ↔ Nano 相隔约 4.22 倍该对噪声地板。
+10 批独立复测在完整候选库中均认回各自型号；这是本批实验结果，不是泛化准确率。
+
+剩余 9 型号均完成预检，其中 8 个补齐；**5.3-Codex 在 low / 32 下仅 44/120 有效**，
+76 次空回答，未达到 80% 门槛，保留为覆盖缺口。其原 none 参照仍在。
+本轮新增 11,320 次逻辑采样、1 次重试，保守记账 **$2.996317**，低于新增 $5.60 上限。
+原有 none / 16 的 10 型号地图独立保留；两套地图的型号集合不同，不能混合距离排名。
 
 选择 32 token 是实测结果：Astra 的 low / 16 pilot 虽有 119/120 有效，
 Sol 的同口径预检却只有 81/120（67.5%），触发质量门槛而停止。改为 32 token 后
 两边预检均通过。Sol／Luna／Terra 同日 `none` 复测均成功，旧 none 参照仍有依据。
-采样方案、成本控制与原始证据见 [本次实验记录](./docs/experiments/2026-09-07-astra-map.md)。
+采样方案、成本控制与原始证据见 [扩库实验](./docs/experiments/2026-09-07-low-map-expansion.md)
+及 [初始 Astra/Sol 实验](./docs/experiments/2026-09-07-astra-map.md)。
 
 ```bash
-node scripts/model-matrix.js --fp-protocol responses-low-32   # 离线查看 Astra / Sol 地图
+node scripts/model-matrix.js --fp-protocol responses-low-32   # 离线查看 10 型号地图与覆盖缺口
 ```
 
 ⚠️ **协议、推理档位和输出上限共同定义口径，参照与待测必须一致**（代码会拦）。
