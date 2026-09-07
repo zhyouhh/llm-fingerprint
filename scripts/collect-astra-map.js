@@ -13,7 +13,7 @@ import { fingerprintProbeFactory, FINGERPRINT_PROTOCOLS } from '../src/probe/htt
 import { fullCells, runBattery } from '../src/probe/runner.js';
 import { loadVendorConfig } from '../src/normalize/index.js';
 import { empiricalDist } from '../src/lib/rng.js';
-import { referencePath, DEFAULT_REFERENCE_ROOT } from '../src/lib/reference-store.js';
+import { referencePath, DEFAULT_REFERENCE_ROOT, loadAllReferences } from '../src/lib/reference-store.js';
 import { validAnswersByCell, REFERENCE_MIN_N } from '../src/stats/noise.js';
 import { modelMatrix, identification, classifyPair } from '../src/layers/model-matrix.js';
 
@@ -124,6 +124,9 @@ async function main() {
     'low32 is a fallback after the low/16 preflight fails; it collects 20 reference + 15 holdout samples/cell.\n' +
     '--dry-run uses a synthetic probe, temporary output, and no API key or network.' });
   if (!endpoint.genuine || endpoint.base_url !== 'https://api.openai.com/v1') throw new Error('This price and token envelope is for the official API only.');
+  if (wider && !args['dry-run'] && loadAllReferences(protocol).some((r) => !MODELS.includes(r.model))) {
+    throw new Error('The low/32 library has expanded; use collect-low-map.js so the full candidate validation is preserved.');
+  }
 
   const { prompts, colorLex } = loadVendorConfig();
   const cells = fullCells(prompts);

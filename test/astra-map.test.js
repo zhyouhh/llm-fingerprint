@@ -2,7 +2,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { loadAllReferences, loadReferenceValidation } from '../src/lib/reference-store.js';
+import { createHash } from 'node:crypto';
+import { loadReference, referencePath } from '../src/lib/reference-store.js';
 import { collectionJobs } from '../scripts/collect-astra-map.js';
 import { fullCells } from '../src/probe/runner.js';
 import { loadVendorConfig } from '../src/normalize/index.js';
@@ -12,16 +13,17 @@ import { identification } from '../src/layers/model-matrix.js';
 
 test('the official Astra/Sol experiment has full, disjoint reference and holdout samples within USD 2', () => {
   const protocol = 'responses-low-32';
-  const refs = loadAllReferences(protocol);
-  const validation = loadReferenceValidation(protocol);
+  const refs = ['gpt-5.6-sol', 'gpt-6-astra'].map((model) => loadReference(model, protocol));
   const evidence = JSON.parse(readFileSync(new URL('../reference/checks/evidence/2026-09-07-astra-sol-low-32-validation.json', import.meta.url)));
+  // This immutable two-candidate experiment remains reproducible after the live library expands.
+  const { samples, ...validation } = evidence;
   assert.deepEqual(refs.map((r) => r.model), ['gpt-5.6-sol', 'gpt-6-astra']);
   assert.equal(validation.validation_complete, true);
   assert.equal(validation.reused_pilot_samples, 0);
   assert.ok(validation.total_accounted_usd <= 2);
   assert.equal(validation.budget.unresolved_reservations, 0);
-  const { samples, ...evidenceSummary } = evidence;
-  assert.deepEqual(evidenceSummary, validation);
+  for (const ref of refs) assert.equal(createHash('sha256').update(readFileSync(referencePath(ref.model, protocol))).digest('hex'),
+    validation.reference_sha256[ref.model]);
   const cells = fullCells(loadVendorConfig().prompts);
   const modelNames = refs.map((r) => r.model);
   const trainIDs = collectionJobs('reference', cells, modelNames, 20).map((j) => j.id);
