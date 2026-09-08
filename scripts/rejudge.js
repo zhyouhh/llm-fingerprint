@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Re-judge existing L1 result files under the CURRENT calibration. ZERO new requests.
+// Re-judge existing L1/L2 result files under the CURRENT calibration. ZERO new requests.
 //
 // This is the 重跑边界 promise being cashed in: the file holds every raw answer, and meta
 // records which reference version, which wire, which cells, how many reps and which

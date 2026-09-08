@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Re-collect a genuine reference, cell by cell.
 //
-//   node scripts/refresh-reference.js --endpoint <id> --model M [--cells l1|all] [--reps 30]
+//   node scripts/refresh-reference.js --endpoint <id> --model M [--cells l1|all|full] [--reps 30]
 //
 // A reference is this project's ground truth, and it has a shelf life: the endpoint it
 // was collected from is itself a moving target. 24 days after the first collection the
@@ -26,7 +26,7 @@ import { selectCells } from '../src/probe/cells.js';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const args = parseArgs();
 
-const USAGE = `node scripts/refresh-reference.js --endpoint <id> --model M [--cells l1|all] [--reps 30]
+const USAGE = `node scripts/refresh-reference.js --endpoint <id> --model M [--cells l1|all|full] [--reps 30]
 
   --endpoint <id>  已知正版端点的 id —— 参照只能从正版采
   --model M        模型（默认取该端点的 models.subject）

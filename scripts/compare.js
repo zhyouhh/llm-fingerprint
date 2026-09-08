@@ -1,10 +1,10 @@
 #!/usr/bin/env node
 // Cross-endpoint comparison — the milestone-1 deliverable.
 //
-//   npm run compare -- [--tier screen|full] [--only a,b] [--sort <column>] [--from-disk]
+//   npm run compare -- [--only a,b] [--sort <column>]
 //
 // Reads whatever each endpoint has already produced under var/runs/ and folds it into
-// one row per endpoint. With --tier it also collects what is missing first.
+// one row per endpoint. Offline only: it never collects missing samples.
 //
 // 决策 #14 — separate columns, no weighted total. Weights would have to come from the
 // person reading the table, so the sort key is switchable instead.
@@ -68,8 +68,7 @@ await runMain(async () => {
 
   console.log(renderTable(sortRows(rows, sortBy)));
   console.log(`\n  sorted by ${sortBy}. † = low confidence (valid rate 20–80%).`);
-  console.log('  (l2) = calibrated, harness effect removed — the only layer that separates');
-  console.log('        "wrapped differently" from "not the same model".');
+  console.log('  (l2) = identification plus calibration; harness is unmeasured without a sampled control.');
   console.log('  (l1) = screen only: an L1 distance still contains the harness difference.');
   console.log('  probes/attempts = summed across every layer this endpoint actually ran.');
 });

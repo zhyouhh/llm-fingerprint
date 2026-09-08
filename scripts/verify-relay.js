@@ -30,7 +30,8 @@ const USAGE = `node scripts/verify-relay.js --endpoint <id> [--subject M] [--con
   --endpoint <id>  端点 id，见 config/endpoints.json
   --subject M      待验模型（默认取该端点的 models.subject）
   --control M      对照模型 —— 必须双方都提供且已独立确认为正版
-  --fp-protocol P  chat | responses —— 只有一种协议有参照时可省略
+  --fp-protocol P  chat | responses | responses-low | responses-low-32
+                   只有一种协议有参照时可省略
   --no-control     不采对照模型：探针减半，H 视为未测（分母走噪声地板），
                    D 改从两份参照算。⚠️ 外壳大的端点上不要用——外壳会被算到模型头上
   --concurrency N  并发请求数（默认 6）。订阅逆向网关账号少，限流时调低`;
@@ -137,7 +138,7 @@ await runMain(async () => {
       ? '       Fewer traces than the genuine endpoint — consistent with a lower reasoning effort.'
       : '       MORE traces than the genuine endpoint — not a downgrade. Could be a higher effort\n' +
         '       default, a different harness, or a different upstream build.');
-    console.log('       Either way the fingerprint cannot see effort; confirm with scripts/quick-check.js.');
+    console.log('       Fingerprints do not verify effort; scripts/quick-check.js is still an unvalidated prototype.');
   }
 
   console.log(`\n  probes ${out.meta.probes} / attempts ${out.meta.http_attempts}`);

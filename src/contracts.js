@@ -8,7 +8,7 @@
 // plan, where five to ten consumers each kept a copy and the copies drifted every time
 // the definition changed. An `import` keeps them in step for free.
 //
-// Plan: docs/plans/2026-08-11-relay-picker-plan.md → 「接口契约与数据 · 判定语义」
+// Current guide: docs/methodology.md; original design: docs/plans/README.md (archive).
 
 import { usageError } from './lib/errors.js';
 

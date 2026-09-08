@@ -19,7 +19,7 @@ baselines/
 # no keys, but the endpoint URL and hostname are in there.
 realtest/
 
-# run artefacts: var/runs/*.json result files, and the SQLite db from milestone 2
+# private measurement artefacts: run records, diagnostics and persistent budget journals
 var/
 
 # runtime

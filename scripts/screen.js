@@ -25,7 +25,8 @@ const USAGE = `node scripts/screen.js --endpoint <id> [--model M] [--control M] 
   --endpoint <id>  端点 id，见 config/endpoints.json
   --model M        待验模型（默认取该端点的 models.subject）
   --control M      对照模型，只用于选格与标定阈值（不采样，不花额度）
-  --fp-protocol P  chat | responses —— 只有一种协议有参照时可省略`;
+  --fp-protocol P  chat | responses | responses-low | responses-low-32
+                   只有一种协议有参照时可省略`;
 
 const { endpoint, apiKey } = resolveEndpointArg(args, { usage: USAGE });
 const subject = args.model ?? endpoint.models.subject;
@@ -84,7 +85,7 @@ await runMain(async () => {
   console.log(`\n  ${label}`);
   if (r.reason) console.log(`    ${r.reason}`);
   if (r.verdict !== VERDICT.CONSISTENT && r.verdict !== VERDICT.NOT_APPLICABLE) {
-    console.log('    → 下一步：node scripts/verify-relay.js --endpoint ' + endpoint.id + '  (L2, 180 次)');
+    console.log('    → 下一步：node scripts/verify-relay.js --endpoint ' + endpoint.id + ' --fp-protocol ' + fpProtocol + '  (L2：活格 ×15×采样侧数)');
   }
 
   const file = writeResultFile({

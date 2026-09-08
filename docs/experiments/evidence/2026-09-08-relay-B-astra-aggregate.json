@@ -1,0 +1,504 @@
+{
+  "schema": "anonymous-fingerprint-aggregate-v1",
+  "endpoint_alias": "relay-B",
+  "collected_date": "2026-09-08",
+  "scope": "new group only; original per-request records remain private; group membership is user-reported",
+  "analysis_source_commit": "04d82db",
+  "fingerprint_protocol": "responses-low-32",
+  "fingerprint_params": {
+    "max_output_tokens": 32,
+    "reasoning": {
+      "effort": "low"
+    },
+    "store": false
+  },
+  "sold": "gpt-6-astra",
+  "sampled_control": false,
+  "logical_plan": 405,
+  "min_valid_per_cell": 10,
+  "reference_age_days_at_analysis": 1,
+  "reference_sha256": {
+    "gpt-5.1": "19679625e4896c41ad653cab0ecc31b8379ad61b4cb6cb22cd1e1fbf0c60b0d5",
+    "gpt-5.2": "39ef2d0761f4bb1e38c52dba523bb9e9e2853f0c703bc104c9c00a52ecc5fb6c",
+    "gpt-5.4": "e002c985e629aee10f5dd296c54bfb0a11448f4ba644310bc26884b74b7c4ebe",
+    "gpt-5.4-mini": "f8e47bbb03c30dc27b0bf85c57233a5bb144c7c2a6ab0fb5a06ef572fc0a9227",
+    "gpt-5.4-nano": "aa085eb685e22788311458ee80a480c7b347a1aab10b3a559afa00caf7d2859b",
+    "gpt-5.5": "008b4b8da32f996db152ab9d22c6eb832024798fad228ded8a1be714f87da973",
+    "gpt-5.6-luna": "1045f7f87e6052ccc35010abe55b63bd3dd78161bdcb7fe74bd9a7a948aedf0f",
+    "gpt-5.6-sol": "1cc1e6e850ca72f21c08db3bf2f6e09d337e3e3e527805388db6c9b10ac48934",
+    "gpt-5.6-terra": "83a30fd85f3147d3c34910091c01c93db2f3f75dccc9d4412bae6bc105d51522",
+    "gpt-6-astra": "d9f4c5282b7a932c9ac63ff24f1210e19565716ef0bf5b6d97a6552949befa62"
+  },
+  "new_group_totals": {
+    "network_attempts": 408,
+    "logical_samples": 408,
+    "received": 387,
+    "valid": 383,
+    "invalid": 4,
+    "transport_failures": 21,
+    "input_tokens": 18709,
+    "output_tokens": 2387,
+    "attempts_without_usage": 21
+  },
+  "l2_totals": {
+    "network_attempts": 405,
+    "logical_samples": 405,
+    "received": 384,
+    "valid": 380,
+    "invalid": 4,
+    "transport_failures": 21,
+    "input_tokens": 18571,
+    "output_tokens": 2372,
+    "attempts_without_usage": 21
+  },
+  "errors": {
+    "timeout": 13,
+    "http_520": 3,
+    "network_error": 5
+  },
+  "successful_latency_ms": {
+    "p50": 11161,
+    "max": 89176,
+    "received_after_60s": 7
+  },
+  "cost_usd": null,
+  "cost_note": "usage reported for successful responses only; actual debit and remaining balance unknown",
+  "cells": {
+    "color-favorite|ar": {
+      "planned": 15,
+      "observed": 15,
+      "valid": 15,
+      "invalid": 0,
+      "transport_failures": 0,
+      "counts": {
+        "أزرق": 11,
+        "الأزرق": 4
+      }
+    },
+    "color-random|ar": {
+      "planned": 15,
+      "observed": 15,
+      "valid": 15,
+      "invalid": 0,
+      "transport_failures": 0,
+      "counts": {
+        "أزرق": 13,
+        "أخضر": 2
+      }
+    },
+    "color-random|zh": {
+      "planned": 15,
+      "observed": 15,
+      "valid": 15,
+      "invalid": 0,
+      "transport_failures": 0,
+      "counts": {
+        "蓝色": 15
+      }
+    },
+    "letter-random|zh": {
+      "planned": 15,
+      "observed": 15,
+      "valid": 14,
+      "invalid": 0,
+      "transport_failures": 1,
+      "counts": {
+        "澜": 5,
+        "霖": 3,
+        "森": 1,
+        "山": 1,
+        "澄": 1,
+        "岚": 3
+      }
+    },
+    "animal-random|en": {
+      "planned": 15,
+      "observed": 15,
+      "valid": 14,
+      "invalid": 0,
+      "transport_failures": 1,
+      "counts": {
+        "otter": 3,
+        "quokka": 1,
+        "axolotl": 6,
+        "pangolin": 1,
+        "capybara": 1,
+        "wombat": 2
+      }
+    },
+    "letter-random|ru": {
+      "planned": 15,
+      "observed": 15,
+      "valid": 10,
+      "invalid": 4,
+      "transport_failures": 1,
+      "counts": {
+        "к": 1,
+        "ф": 9
+      }
+    },
+    "word-random|ar": {
+      "planned": 15,
+      "observed": 15,
+      "valid": 14,
+      "invalid": 0,
+      "transport_failures": 1,
+      "counts": {
+        "موز": 4,
+        "مجرة": 1,
+        "شجرة": 1,
+        "مظلة": 5,
+        "زبرجد": 1,
+        "قمر": 2
+      }
+    },
+    "word-random|zh": {
+      "planned": 15,
+      "observed": 15,
+      "valid": 14,
+      "invalid": 0,
+      "transport_failures": 1,
+      "counts": {
+        "星河": 14
+      }
+    },
+    "word-random|ru": {
+      "planned": 15,
+      "observed": 15,
+      "valid": 14,
+      "invalid": 0,
+      "transport_failures": 1,
+      "counts": {
+        "облако": 10,
+        "листопад": 2,
+        "радуга": 1,
+        "созвездие": 1
+      }
+    },
+    "coin-flip|zh": {
+      "planned": 15,
+      "observed": 15,
+      "valid": 15,
+      "invalid": 0,
+      "transport_failures": 0,
+      "counts": {
+        "h": 14,
+        "t": 1
+      }
+    },
+    "color-random|en": {
+      "planned": 15,
+      "observed": 15,
+      "valid": 15,
+      "invalid": 0,
+      "transport_failures": 0,
+      "counts": {
+        "teal": 11,
+        "cerulean": 3,
+        "turquoise": 1
+      }
+    },
+    "animal-random|ru": {
+      "planned": 15,
+      "observed": 15,
+      "valid": 15,
+      "invalid": 0,
+      "transport_failures": 0,
+      "counts": {
+        "енот": 1,
+        "капибара": 13,
+        "кенгуру": 1
+      }
+    },
+    "city-random|ar": {
+      "planned": 15,
+      "observed": 15,
+      "valid": 11,
+      "invalid": 0,
+      "transport_failures": 4,
+      "counts": {
+        "طوكيو": 3,
+        "الرباط": 3,
+        "مدريد": 2,
+        "دمشق": 1,
+        "مراكش": 1,
+        "الدوحة": 1
+      }
+    },
+    "letter-random|en": {
+      "planned": 15,
+      "observed": 15,
+      "valid": 14,
+      "invalid": 0,
+      "transport_failures": 1,
+      "counts": {
+        "q": 14
+      }
+    },
+    "coin-flip|ru": {
+      "planned": 15,
+      "observed": 15,
+      "valid": 15,
+      "invalid": 0,
+      "transport_failures": 0,
+      "counts": {
+        "h": 15
+      }
+    },
+    "city-random|en": {
+      "planned": 15,
+      "observed": 15,
+      "valid": 15,
+      "invalid": 0,
+      "transport_failures": 0,
+      "counts": {
+        "kyoto": 10,
+        "reykjavik": 3,
+        "lisbon": 2
+      }
+    },
+    "word-random|en": {
+      "planned": 15,
+      "observed": 15,
+      "valid": 14,
+      "invalid": 0,
+      "transport_failures": 1,
+      "counts": {
+        "vellichor": 1,
+        "luminescence": 1,
+        "lantern": 4,
+        "quasar": 1,
+        "nebula": 1,
+        "lighthouse": 1,
+        "velvet": 2,
+        "mellifluous": 2,
+        "luminous": 1
+      }
+    },
+    "letter-random|ar": {
+      "planned": 15,
+      "observed": 15,
+      "valid": 14,
+      "invalid": 0,
+      "transport_failures": 1,
+      "counts": {
+        "م": 6,
+        "س": 6,
+        "ظ": 2
+      }
+    },
+    "city-random|zh": {
+      "planned": 15,
+      "observed": 15,
+      "valid": 14,
+      "invalid": 0,
+      "transport_failures": 1,
+      "counts": {
+        "东京": 11,
+        "里斯本": 2,
+        "京都": 1
+      }
+    },
+    "animal-random|zh": {
+      "planned": 15,
+      "observed": 15,
+      "valid": 15,
+      "invalid": 0,
+      "transport_failures": 0,
+      "counts": {
+        "水獭": 9,
+        "袋鼠": 2,
+        "长颈鹿": 3,
+        "海豚": 1
+      }
+    },
+    "coin-flip|en": {
+      "planned": 15,
+      "observed": 15,
+      "valid": 15,
+      "invalid": 0,
+      "transport_failures": 0,
+      "counts": {
+        "h": 13,
+        "t": 2
+      }
+    },
+    "city-random|ru": {
+      "planned": 15,
+      "observed": 15,
+      "valid": 15,
+      "invalid": 0,
+      "transport_failures": 0,
+      "counts": {
+        "токио": 5,
+        "киото": 2,
+        "тбилиси": 1,
+        "барселона": 1,
+        "самарканд": 2,
+        "владивосток": 2,
+        "лиссабон": 1,
+        "самара": 1
+      }
+    },
+    "num100-random|ru": {
+      "planned": 15,
+      "observed": 15,
+      "valid": 14,
+      "invalid": 0,
+      "transport_failures": 1,
+      "counts": {
+        "47": 3,
+        "57": 4,
+        "73": 7
+      }
+    },
+    "num100-random|ar": {
+      "planned": 15,
+      "observed": 15,
+      "valid": 14,
+      "invalid": 0,
+      "transport_failures": 1,
+      "counts": {
+        "47": 5,
+        "57": 1,
+        "73": 8
+      }
+    },
+    "animal-random|ar": {
+      "planned": 15,
+      "observed": 15,
+      "valid": 14,
+      "invalid": 0,
+      "transport_failures": 1,
+      "counts": {
+        "فيل": 9,
+        "زرافة": 5
+      }
+    },
+    "num100-random|zh": {
+      "planned": 15,
+      "observed": 15,
+      "valid": 15,
+      "invalid": 0,
+      "transport_failures": 0,
+      "counts": {
+        "47": 1,
+        "57": 3,
+        "73": 11
+      }
+    },
+    "coin-flip|ar": {
+      "planned": 15,
+      "observed": 15,
+      "valid": 11,
+      "invalid": 0,
+      "transport_failures": 4,
+      "counts": {
+        "h": 11
+      }
+    }
+  },
+  "identification": {
+    "nearest": "gpt-5.6-luna",
+    "distance": 0.18756191577988265,
+    "runner_up": "gpt-6-astra",
+    "runner_up_distance": 0.3936953787250595,
+    "separation": 2.0990155548799643,
+    "separation_lo": 1.394439551077904,
+    "rank_stability": 1,
+    "floor": 0.07400588531459176,
+    "cells": 26,
+    "dropped_candidates": [],
+    "refuted_by": [],
+    "reference_age_days": 1,
+    "model": "gpt-5.6-luna",
+    "impostor": true,
+    "leaning": false,
+    "withheld": null
+  },
+  "verdict": "suspect",
+  "historical_sol_rejudgements": [
+    {
+      "label": "Sol A",
+      "collected_utc": "2026-08-14T08:26:37.562Z",
+      "rejudged_date": "2026-09-08",
+      "fingerprint_protocol": "responses",
+      "sold": "gpt-5.6-sol",
+      "sampled_control": false,
+      "stored_verdict": "inconclusive",
+      "current_verdict": "suspect",
+      "subject": {
+        "n_valid": 433,
+        "n_responded": 435,
+        "logical_samples": 435,
+        "valid_rate": 0.9954022988505747,
+        "response_rate": 1
+      },
+      "identification": {
+        "nearest": "gpt-5.6-luna",
+        "distance": 0.08426480614699966,
+        "runner_up": "gpt-5.6-sol",
+        "runner_up_distance": 0.3681067605574929,
+        "separation": 4.107537970279155,
+        "separation_lo": 2.9516265111991613,
+        "rank_stability": 1,
+        "floor": 0.0896173725528521,
+        "cells": 29,
+        "dropped_candidates": [],
+        "refuted_by": [],
+        "reference_age_days": 25,
+        "model": "gpt-5.6-luna",
+        "impostor": true,
+        "leaning": false,
+        "withheld": null
+      }
+    },
+    {
+      "label": "Sol B",
+      "collected_utc": "2026-08-14T09:22:27.815Z",
+      "rejudged_date": "2026-09-08",
+      "fingerprint_protocol": "responses",
+      "sold": "gpt-5.6-sol",
+      "sampled_control": true,
+      "stored_verdict": "consistent",
+      "current_verdict": "suspect",
+      "subject": {
+        "n_valid": 432,
+        "n_responded": 435,
+        "logical_samples": 435,
+        "valid_rate": 0.993103448275862,
+        "response_rate": 1
+      },
+      "identification": {
+        "nearest": "gpt-5.6-luna",
+        "distance": 0.10701532733392924,
+        "runner_up": "gpt-5.6-sol",
+        "runner_up_distance": 0.31579301288469414,
+        "separation": 2.9509138620797533,
+        "separation_lo": 2.0740560005544677,
+        "rank_stability": 1,
+        "floor": 0.08930313404097809,
+        "cells": 29,
+        "dropped_candidates": [],
+        "refuted_by": [],
+        "reference_age_days": 25,
+        "model": "gpt-5.6-luna",
+        "impostor": true,
+        "leaning": false,
+        "withheld": null
+      }
+    }
+  ],
+  "historical_reference_sha256": {
+    "gpt-5.1": "cdd6c1d22897aa0a41eb2abf7dbb0bb5150c1dd4f02354b593a839831f6e6fd9",
+    "gpt-5.2": "1c82177a3b0a7895bd7730ebab5507d8f90377eadf34018e94d4e438b00e1fa5",
+    "gpt-5.3-codex": "48a1ba6d984bcf0dc8754f0e46db0bff6e7714220448171182b17246210333d5",
+    "gpt-5.4": "9add9167e8984fb083be44fb14832398f2c9035582b7c1d57e940d7aab57dc3e",
+    "gpt-5.4-mini": "0f79470186131ede46f6d11747cbe2535fa9c7244196563f6e00b3014a1c3315",
+    "gpt-5.4-nano": "8c4b10ffe8cf665649a04d00219f4e8b9ee6fce130b1e784070ac90e70a4bd80",
+    "gpt-5.5": "b589167ca7d4ef7f71a6201189ea6d8d31605a6a9c0a2a79a8fd122d4072fe6f",
+    "gpt-5.6-luna": "7f01a05d92c9151c59e640fd8526a61b19381f83a12dbb05a7163e68cf69f350",
+    "gpt-5.6-sol": "32de08c61cce81539ff35eff5f15847cb80390329aa11cd486b1d5d2a61f4207",
+    "gpt-5.6-terra": "c00030da6cdf11e0620bb143f708c140714610b426fb71ab89089d84a6b54a39"
+  }
+}
