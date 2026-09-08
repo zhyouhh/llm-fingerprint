@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// L2 — calibrated verification against the stored genuine reference. 180 probes.
+// L2 — verification against stored references: live cells ×15×sampled sides.
 //
 //   node scripts/verify-relay.js --endpoint <id> [--subject M] [--control M]
 //

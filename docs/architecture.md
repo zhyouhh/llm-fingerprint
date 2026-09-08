@@ -16,8 +16,8 @@ CLI 与网页共用 `src/` 的统计、归一化与判定。网页在浏览器�
 | `src/layers/` | L0/L1/L2、统一指认、模型矩阵、存量重判和横评 |
 | `src/lib/config.js` | 端点配置与密钥解析；其他脚本不自行取 key |
 | `src/lib/reference-store.js` | 按协议加载参照、排除日期快照、验证 low/32 候选及 SHA |
-| `src/lib/collection-budget.js` | 持久 JSONL 预算、并发预留、锁与恢复 |
-| `scripts/` | 单一职责 CLI；横评/重判/地图/指认均可离线运行 |
+| `src/lib/collection-budget.js` | 持久 JSONL 预算、并发预留、结算与 journal 恢复 |
+| `scripts/` | 单一职责 CLI；collector 管理采集锁，横评/重判/地图/指认均可离线运行 |
 | `ui/src/core/` | 浏览器的引擎接线、代理客户端、数据加载、IndexedDB |
 | `ui/worker/` | 路径还原、代理守卫、静态资源 |
 
