@@ -1,6 +1,6 @@
 # 架构与数据
 
-CLI 与网页共用 `src/` 的统计、归一化与判定。网页在浏览器采样和计算，Cloudflare Worker
+CLI 与网页共用 `src/` 的统计、归一化与判定。网页在浏览器采样和计算，线上 Nginx 与 Node 服务、开发环境 Worker
 只提供无状态路径代理与静态资源；没有 SQLite、后端历史、KV、D1 或 Durable Object 存储。
 旧 VPS/SQLite 设计见 [历史方案](plans/README.md)，不属于待实现架构。
 
@@ -28,20 +28,20 @@ Node.js >=24 是 package.json 的运行版本契约，当前不依赖 node:sqlit
 ## 浏览器与 Worker
 
 浏览器把 `https://relay.example/v1` 改写为同源 `/p/relay.example/v1`，共享 HTTP 客户端继续
-拼接 `/responses` 等路径。Worker 再还原为 HTTPS 上游请求，转发用户 Authorization。
+拼接 `/responses` 等路径。同源代理再还原为 HTTPS 上游请求，转发用户 Authorization。
 这种路径代理避免另造请求信封，也保持 CLI/网页使用同一出站代码。
 
 - 仅支持 GET/POST；目标与路径按 `ui/worker/proxy.js` 的规则校验，只允许 HTTPS。
   阻止 IP 字面量、localhost、`.internal`、`.local` 等目标。
 - 路径允许 `/responses`、`/chat/completions`、`/models`、`/api/status`；请求体上限 64KB。
-- Worker 原生限流绑定按 IP 计，配置为每分钟 1,200；上游超时 100,000ms。
+- 生产由 Nginx 与 Node 限流，本地 Worker 使用限流绑定，按 IP 计，配置为每分钟 1,200；上游超时 100,000ms。
 - 透传响应头，去除 content-encoding、content-length、transfer-encoding、set-cookie。
 - key 仅在页面内存与转发请求头；当前实现不记录目标 URL、key 或报文体，不声称已有持久访问日志。
 - `compatibility_date` 当前固定 2026-08-11，与已安装 workerd 对齐；升级运行时后再调整。
 
 样本与历史存在浏览器 IndexedDB。关闭标签页任务会中断；已保存部分可查看、导出、重判，
 尚无格子级续跑。CLI 的持久账本恢复不能当作 UI 已具备同一能力。
-公开站点为 https://llmfingerprint.z0y0h.work ；Git 推送不会自动等于本次代码已部署。
+公开站点为 https://llmfingerprint.z0y0h.com ；Git 推送不会自动等于本次代码已部署。
 
 ## 平台适配与展示
 

@@ -3,12 +3,11 @@
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "Web front end for llm-fingerprint. The statistics run in the browser; the Worker only proxies.",
+  "description": "Web front end for llm-fingerprint. The statistics run in the browser; the server only proxies.",
   "scripts": {
     "data": "node scripts/build-data.js",
     "dev": "npm run data && vite dev",
     "build": "npm run data && vite build",
-    "deploy": "npm run build && wrangler deploy",
     "test": "node --test \"test/**/*.test.js\""
   },
   "devDependencies": {

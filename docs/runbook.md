@@ -115,7 +115,10 @@ dev 使用同一 Worker 的本地 workerd；不要把 compatibility_date 任意�
 关闭页面会中断任务，已有样本保留，但 UI 没有按格续跑。实时检测只用 none/16 库，
 low/32 地图展示不代表已接入实时检测。
 
-只有获得部署授权才运行 `npm --prefix ui run deploy`，目标为 llmfingerprint.z0y0h.work。
+`llmfingerprint.z0y0h.com` 在德国独立站。Cloudflare 仅解析 DNS，不能用 Wrangler 绑定此域名。
+生产发布用 `npm --prefix ui run build` 的 `ui/dist/client`，排除 source map、`.assetsignore` 及本地配置。
+发布前校验文件清单和同源代理，切换后保留上一版哈希资源以兼容已打开的页面。回退时恢复上一版静态目录。
+旧站的 IndexedDB 不会自动迁移，切换浏览器站点前先在旧站导出需要的样本。
 commit/push 本身不是部署。验证已有本地服务时复用服务，不擅自重启用户运行中的进程。
 
 ## 验证、提交与私有数据

@@ -1,6 +1,6 @@
 # ui/ — 网页约束
 
-公开站点：https://llmfingerprint.z0y0h.work 。计算在浏览器，Worker 只做代理和静态资源。
+公开站点：https://llmfingerprint.z0y0h.com 。计算在浏览器，生产用德国独立站的 Node 代理与 Nginx 静态资源，Worker 仅用于开发。
 本目录补充根 [CLAUDE.md](../CLAUDE.md)；AGENTS.md 必须是指向本文件的软链。
 完整机制见 [架构](../docs/architecture.md)，命令见 [操作手册](../docs/runbook.md)。
 
@@ -13,7 +13,7 @@
 - 零运行时依赖；devDependencies 仅 vite、wrangler、@cloudflare/vite-plugin。新增要登记原因。
 - key 仅在页面内存与请求头；样本/历史进 IndexedDB，key 不进存储、日志、URL 或导出文件。
 - 关闭标签页会中断；已有样本可查看、导出、重判。没有格子级续跑，不在 UI 复制采集编排来补。
-- Worker 不做 bootstrap/历史存储；无 SQLite/KV/D1/DO。不要恢复旧 M2 服务端方案。
+- 服务端不做 bootstrap/历史存储；无 SQLite/KV/D1/DO。不要恢复旧 M2 服务端方案。
 
 ## 代理
 
@@ -59,4 +59,4 @@
 - 参照 collected_utc 超过 90 天标黄；低档 10/10 是所列候选的同批实验，无跨日期/库外验证。
 - 改 UI 接线或展示跑 npm --prefix ui test；改参照或构建跑 npm --prefix ui run build。
 - 花额度前用 scripts/stub-relay.js 验证真实入口与停止路径，不用付费采样当调试。
-- 发布命令 npm --prefix ui run deploy 只在授权部署时执行；commit/push 与部署分开。
+- 发布前运行 `npm --prefix ui run build`，按 `docs/runbook.md` 更新独立站的静态资源。不要用 Wrangler 绑定生产域名。

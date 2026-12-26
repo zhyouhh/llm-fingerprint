@@ -14,9 +14,9 @@
     // proxy. The list is exhaustive: every other path is a static file or the app shell.
     "run_worker_first": ["/p/*"]
   },
-  "routes": [
-    { "pattern": "llmfingerprint.z0y0h.work", "custom_domain": true }
-  ],
+  // Production is on the dedicated nginx host. Never claim its DNS record here.
+  "workers_dev": false,
+  "preview_urls": false,
   "observability": { "enabled": true },
   // A full L2 is ~870 probes at concurrency 6, i.e. bursts of a few hundred per minute
   // from one visitor. 1200/min leaves room for that plus a retry storm, while still

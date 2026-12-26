@@ -4,7 +4,7 @@
 // headers and because L0 needs to READ the upstream response headers, which a cross-origin
 // fetch would hide. Both problems disappear if the probe URL is same-origin.
 //
-//   given  https://llmfingerprint.z0y0h.work/p/relay.com/v1/responses
+//   given  https://llmfingerprint.z0y0h.com/p/relay.com/v1/responses
 //   fetch  https://relay.com/v1/responses
 //
 // 🔴 Shaped as a path rewrite rather than a "forward this JSON envelope" API on purpose:
@@ -80,7 +80,7 @@ export function assertHostAllowed(hostport, { allowLocal = false } = {}) {
  *
  * 🔴 Derived from the INBOUND host, not from an env var or a build flag. A flag can be set
  * in production by accident; the inbound host cannot — a request that arrived at
- * llmfingerprint.z0y0h.work was not served by `vite dev`. This is what lets the local stub
+ * llmfingerprint.z0y0h.com was not served by `vite dev`. This is what lets the local stub
  * relay be exercised end to end (ui/scripts/stub-relay.js) without ever loosening the
  * deployed proxy, which matters because the alternative is testing the run flow by
  * spending real probes against a real relay.

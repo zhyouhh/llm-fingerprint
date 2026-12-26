@@ -1,7 +1,7 @@
 # llm-fingerprint
 
 用固定问题的单 token 答案分布，检测第三方 LLM API 的行为是否符合所售型号。
-公共站点：https://llmfingerprint.z0y0h.work 。CLI 与浏览器共用统计和判定实现。
+公共站点：https://llmfingerprint.z0y0h.com 。CLI 与浏览器共用统计和判定实现。
 
 ## 规则与事实来源
 
@@ -99,4 +99,4 @@ npm --prefix ui run build
 - 测试中的 test/fixtures/reference 是冻结输入，不能随 live reference 刷新以掩盖回归。
 - 遵循上级工作空间协作规则：有独立实施任务才委派；review 使用 Codex。
   本项目按 task commit 后审，修复后复审至 APPROVED；统计正确性还须由测试验证。
-- 提交/推送与部署是不同动作；只有授权部署时才运行 deploy。不重启或关闭用户已有服务。
+- 提交/推送与部署是不同动作；生产发布遵循 `docs/runbook.md` 的独立站流程。不重启或关闭用户已有服务。

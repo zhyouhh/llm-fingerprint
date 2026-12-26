@@ -31,7 +31,7 @@ const bundle = JSON.parse(readFileSync(path.join(ROOT, 'ui/public/data/reference
 
 /* ── the proxy is the only server-side code; its guards are the security model ── */
 
-const inbound = (p, host = 'llmfingerprint.z0y0h.work') => new URL(`https://${host}${p}`);
+const inbound = (p, host = 'llmfingerprint.z0y0h.com') => new URL(`https://${host}${p}`);
 
 test('proxy rewrites /p/<host>/<path> onto https', () => {
   assert.equal(resolveTarget(inbound('/p/api.relay.com/v1/responses')).href,
@@ -61,14 +61,14 @@ test('proxy forwards only the probe paths', () => {
 });
 
 test('proxy will not be pointed at itself', () => {
-  assert.throws(() => resolveTarget(inbound('/p/llmfingerprint.z0y0h.work/v1/models'),
-    'llmfingerprint.z0y0h.work'), ProxyError);
+  assert.throws(() => resolveTarget(inbound('/p/llmfingerprint.z0y0h.com/v1/models'),
+    'llmfingerprint.z0y0h.com'), ProxyError);
 });
 
 test('the local escape hatch is keyed on the INBOUND host, never a flag', () => {
   assert.equal(isLocalDeployment('localhost'), true);
   assert.equal(isLocalDeployment('127.0.0.1'), true);
-  assert.equal(isLocalDeployment('llmfingerprint.z0y0h.work'), false);
+  assert.equal(isLocalDeployment('llmfingerprint.z0y0h.com'), false);
   // Served from localhost: the stub relay is reachable, over http.
   assert.equal(resolveTarget(new URL('http://localhost:5177/p/localhost:8791/v1/responses')).href,
     'http://localhost:8791/v1/responses');

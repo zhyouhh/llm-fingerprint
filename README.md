@@ -3,8 +3,8 @@
 用固定问题的单 token 答案分布，检查第三方 API 的行为是否符合所售模型，
 复现自 [One Token Is Enough](https://arxiv.org/abs/2607.10252)。
 
-[网页版](https://llmfingerprint.z0y0h.work) 输入中转 URL 与自己的 key 即可检测；
-[型号地图](https://llmfingerprint.z0y0h.work/map) 无需 key。计算在浏览器，服务端是无状态代理，
+[网页版](https://llmfingerprint.z0y0h.com) 输入中转 URL 与自己的 key 即可检测；
+[型号地图](https://llmfingerprint.z0y0h.com/map) 无需 key。计算在浏览器，服务端是无状态代理，
 key 不写入应用存储或日志。CLI 与网页共用判定代码。
 
 使用方法见 [操作手册](docs/runbook.md)，方法、架构与实验见 [文档索引](docs/README.md)。
